@@ -5,7 +5,7 @@ domain:
   - collapse cosmology
 claim_confidence: core
 created: 2026-04-23
-updated: 2026-07-01
+updated: 2026-10-02
 ---
 
 # Primordial Crystal Lattice Is The Maximum Low-Energy State
@@ -32,12 +32,18 @@ At the same time, the lattice is not eternally superstable. The universe expands
 - Maximum stability and extreme binding are compatible.
 - Maximum low-energy stability does not imply perfect eternal equilibrium.
 
-> [!note] Onset vs selection (2026-07-01)
+> [!warning] Historical AI synthesis (2026-07-01); onset argument superseded
+> The following passage originated as SYNTH, not an Eric-confirmed resolution. Its non-persistence argument conflicts with Eric's October 2 clarification below; preserve it as history, not his current explanation of onset.
+>
 > The low-energy / crystallization claim answers *why this structure* — the lattice is the stable low-energy attractor among actualized configurations, which is why Planck length and `c` come out fixed. It does not answer *why collapse at all* (onset), because pure potential has no usable energy, so there is no void-to-lattice energy gradient to roll down. Onset rests on the non-persistence of unconstraint (stability is constraint). The water-freezing image is *pulled* by a pre-existing phase diagram; collapse is *pushed* by non-persistence and merely lands at low energy. Keep the two scoped separately. See `research/2026-07-01 Natural Philosophy Clarifications.md`.
+
+> [!note] Authorial clarification (2026-10-02)
+> Eric calls the unconstrained condition a "superstable fluid" and states that it can remain undifferentiated, but once a first relation forms it cannot resist the resulting phase shift. This is a conditional response to first relation, not a claim that unconstraint alone cannot persist. The origin of that first relation and the mechanism of the subsequent shift remain open. See [[What Merit Does The Natural Philosophy Have]].
 
 ## Evidence Or Support
 
 - User clarification, 2026-04-23.
+- User clarification, 2026-10-02, on the undifferentiated fluid and its response to first relation; this does not empirically verify the lattice claims.
 - Related to [[C Is Relational Update Rate]], [[Constraint Creates Energetic Binding]], and [[Black Holes Are Over-Constrained Potential States]].
 
 ## Revision Or Falsification Conditions

@@ -6,7 +6,7 @@ domain:
   - collapse cosmology
 claim_confidence: core
 created: 2026-04-23
-updated: 2026-04-23
+updated: 2026-10-02
 ---
 
 # Meaning Through Subtraction
@@ -43,3 +43,5 @@ As constraint increases, meaning can increase even while information potential d
 ## Notes
 
 This concept is one of the main hinges between the symbolic and cosmological layers.
+
+**Terminology clarification, 2026-10-02:** Eric's later description of pure unconstraint as "maximum data with no information" is preserved in [[Analog Substrate]]. The opening white-noise comparison on this page concerns usable meaning within already describable signals. It should not make [[Information Begins At First Relation]] a claim only about conscious interpretation, or treat undifferentiated potential as literal noise with already defined samples. Shannon entropy, actual relational information, and usable meaning require separate treatment.

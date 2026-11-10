@@ -5,7 +5,7 @@ domain:
   - collapse cosmology
 claim_confidence: core
 created: 2026-04-23
-updated: 2026-04-23
+updated: 2026-10-02
 ---
 
 # There Was No Temporal Before The First Relation
@@ -15,6 +15,9 @@ updated: 2026-04-23
 There was no temporal "before" the first relation. The first relation and the first moment are the same event.
 
 ## Reasoning
+
+> [!warning] Later clarification (2026-10-02)
+> Eric now allows the unconstrained fluid to remain undifferentiated and says that once a first relation forms it cannot resist the resulting phase shift. Earlier instability language below should not be taken to establish unavoidable onset or to override this clarification. He has not explicitly revised the claim that time begins with first relation. How to express "can remain" without implying elapsed time is still open. See [[What Merit Does The Natural Philosophy Have]].
 
 If time is the causal tick of collapse, then time does not exist prior to the establishment of relation. It is a category mistake to imagine pure possibility sitting in time for some duration before the first collapse event.
 

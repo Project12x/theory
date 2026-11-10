@@ -10,7 +10,7 @@ domain:
   - natural philosophy
 claim_confidence: mixed
 created: 2026-06-24
-updated: 2026-07-01
+updated: 2026-10-02
 ---
 
 # Open Questions And Term Refinement Register
@@ -42,6 +42,9 @@ Eric clarified further on 2026-07-01 (see `research/2026-07-01 Natural Philosoph
 
 ## Natural Philosophy Register
 
+> [!note] Authorial update (2026-10-02)
+> Eric describes the unconstrained condition as a "superstable fluid": it can remain undifferentiated, but once a first relation forms it cannot resist the resulting phase shift. Earlier AI non-persistence explanations of onset are superseded as accounts of his position. The origin of the first relation and the mechanism of the conditional shift remain open. This does not explicitly revise the no-temporal-before claim. See [[What Merit Does The Natural Philosophy Have]].
+
 ### Terms Needing Refinement
 
 #### Natural Philosophy
@@ -65,12 +68,16 @@ Related pages:
 
 Current use: pre-geometric possibility prior to relation, actual information, space, time, and ordinary causality.
 
+Eric clarified on 2026-10-02 that he starts from "pure unconstraint," which can be seen as nothingness but which he sees as "maximum data with no information - extreme white noise of sorts." The full statement is preserved in [[Analog Substrate]]. Reading "data" as unrestricted potential for differentiation is provisional AI interpretation, not an adopted technical definition. The absence of actual information must not be reduced to absence of conscious meaning.
+
 Refinement needed:
 
 - define it without smuggling in space, time, energy, or pre-existing causal process
 - distinguish "all possibility" from an actual inventory of things
+- clarify what "maximum data" attributes to unconstraint without presupposing already distinguishable data; no quantitative maximum has been defined
+- preserve the white-noise analogy without importing literal samples, probabilities, time, or a Shannon-entropy measure into the pre-relational condition
 - clarify whether it is a state, non-state, field, substrate, logical condition, or limit concept
-- explain why it is unstable toward relation without describing that instability temporally
+- explain the phase response once a first relation forms, without assuming prior unconstraint is necessarily unstable or introducing time before relation
 
 Related pages:
 
@@ -106,7 +113,7 @@ Refinement needed:
 - distinguish cosmological crystallization from symbolic or institutional crystallization
 - clarify when crystallization language becomes too material or too spatial
 
-Refined 2026-07-01 — onset vs selection: the low-energy crystallization claim answers *why this structure* (the lattice is the stable low-energy attractor; it fixes Planck length and `c`), not *why collapse at all* (onset). Onset cannot be driven by an energy gradient, because pure potential has no usable energy, so there is no void-to-lattice gradient to roll down; onset rests on the non-persistence of unconstraint (stability is constraint, so unconstraint cannot persist). The water-freezing image is *pulled* by a pre-existing phase diagram; collapse is *pushed* by non-persistence and merely lands at low energy. Keep the two scoped separately; do not let the energy story explain onset.
+Historical AI synthesis, 2026-07-01 — onset vs selection (the non-persistence argument is superseded by Eric's October 2 clarification): the low-energy crystallization claim answers *why this structure* (the lattice is the stable low-energy attractor; it fixes Planck length and `c`), not *why collapse at all* (onset). Onset cannot be driven by an energy gradient, because pure potential has no usable energy, so there is no void-to-lattice gradient to roll down; onset rests on the non-persistence of unconstraint (stability is constraint, so unconstraint cannot persist). The water-freezing image is *pulled* by a pre-existing phase diagram; collapse is *pushed* by non-persistence and merely lands at low energy. Keep the two scoped separately; do not let the energy story explain onset.
 
 Related pages:
 
@@ -133,18 +140,19 @@ Related pages:
 
 #### Relation, Constraint, Collapse
 
-Current use: one literal operation across levels: relation constrains, constraint collapses potential into actual information.
+Current use, clarified 2026-10-02: different operations share "the fundamental ability of relation and constraint to create complexity." This specifies Eric's earlier correction: "they're not the same operation - they're victims of the same circumstances". The earlier cross-domain literal-identity formulation is rejected; see [[Different Operations Are Subject To The Same Circumstances]]. Separate propositions about how relation constrains a particular system are not automatically rejected by this correction.
 
 Refinement needed:
 
-- provide a substrate-neutral definition of a constraint event
-- identify what plays the role of possibility, relation, irreversibility, and energy cost at each level
-- prevent the claim from becoming a loose family resemblance
-- clarify whether "collapse" should remain the master term or be reserved for specific contexts
+- specify the relevant meaning of complexity in each comparison
+- explain the conditions under which relation and constraint can generate complexity through different mechanisms
+- distinguish common circumstances from shared vocabulary without imposing identity of operations
+- identify which uses of "collapse" describe particular processes and which serve as comparative language
 
 Related pages:
 
-- [[Collapse Constraint And Relation Are One Operation]]
+- [[Different Operations Are Subject To The Same Circumstances]]
+- [[Collapse Constraint And Relation Are One Operation]] — rejected historical formulation.
 - [[Collapse Across Scales]]
 - [[Constraint As Information]]
 
@@ -343,7 +351,7 @@ Related pages:
 
 Sharpened 2026-07-01:
 
-- Onset vs selection: state, non-temporally and non-dispositionally, *why unconstraint is non-persistent* (the onset question), keeping it separate from the low-energy attractor account (the selection question). What is the cleanest statement of "stability is constraint, so unconstraint cannot persist" that adds no smuggled property to the void?
+- Historical onset question, superseded 2026-10-02: why is unconstraint non-persistent? Eric now explicitly allows the undifferentiated condition, so do not require him to defend that earlier AI premise. The current questions are what makes first relation possible or actual, why the fluid cannot resist the resulting phase shift, and what selects its structure.
 - Emergent Lorentz invariance: can a *local* update rule make its own lattice rest-frame undetectable — produce reciprocal (symmetric) time dilation — rather than leaving a preferred frame? This is the single hardest and most testable natural-philosophy problem (T2), and the analog-gravity literature shows it generically requires fine-tuning to survive the ~1e-18 bounds. Test seed: H5 (M0 kernel) speed-invariance under graph-automorphism boosts.
 - Black-hole information: adopt holographic complementarity (interior encoded on the horizon from our side; full region from its own side) and retire "reabsorption," or keep reabsorption and accept the collision with the Page-curve result — which?
 - `h` naming: settle the minimum-length primitive (`λ`, with `c = λ/τ`) as distinct from both the Planck constant `ħ` and the derived Planck length `ℓ_P`; assign the action-quantum axis (`ħ`) its own place in the ADC picture.
@@ -673,6 +681,7 @@ Related pages:
 - How should socially charged source claims be separated into core claims, personal register, rhetorical vessel, and AI-organized residue?
 - What is the difference between real magic, fake magic, and failed real-magic lineage?
 - What happens to symbolic entities when AI becomes a high-bandwidth nonhuman node in the distributed VM?
+- Where does finished-but-untransmitted work sit on the entityhood gradient — stored constraint, a born-dormant entity, or nothing yet in shared space? Does entityhood begin at creation or at first transmission? (Added 2026-07-01; see [[Unshared Work As Born-Dormant Symbolic Entity]].)
 
 ## Relevant Pages
 
@@ -682,7 +691,8 @@ Related pages:
 - [[AI-Injected Claim Review Queue]]
 - [[What Would Falsify Collapse Cosmology]]
 - [[Can Consciousness Be Externally Verified]]
-- [[Collapse Constraint And Relation Are One Operation]]
+- [[Different Operations Are Subject To The Same Circumstances]]
+- [[Collapse Constraint And Relation Are One Operation]] — rejected historical formulation.
 - [[CHPE Is A Formalization Branch]]
 - [[Morality Is A Symbolic Entity Not A Natural Law]]
 - [[Symbolic Entity]]

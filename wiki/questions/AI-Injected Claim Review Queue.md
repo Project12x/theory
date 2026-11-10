@@ -7,7 +7,7 @@ domain:
   - formal physics program
 claim_confidence: suspect
 created: 2026-04-23
-updated: 2026-04-23
+updated: 2026-10-02
 ---
 
 # AI-Injected Claim Review Queue
@@ -37,6 +37,7 @@ The current source documents contain a mixture of Eric's intended ideas, AI-orga
 
 ## Initial Suspect Or Needs-Confirmation Items
 
+- Cross-domain identity of operations: explicitly rejected on 2026-10-02. Eric said the processes are "victims of the same circumstances." Use [[Different Operations Are Subject To The Same Circumstances]]; retain [[Collapse Constraint And Relation Are One Operation]] as rejected history. Earlier compiled notes attributed the stronger formulation to Eric, and the assistant repeated it in the current discussion; neither warrants overriding this correction. Critiques requiring proof of that identity must be revised rather than counted against the clarified position.
 - Regional/non-uniform expansion variation: rejected as current claim on 2026-04-23.
 - Any CHPE mathematical target or tolerance: AI-assisted formal scaffold.
 - Any strongly personalized language that presents motives, certainty, or identity claims beyond Eric's own intended framing.

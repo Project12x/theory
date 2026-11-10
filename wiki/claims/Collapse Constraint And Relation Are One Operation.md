@@ -1,16 +1,19 @@
 ---
 type: claim
-status: argued
+status: rejected
 domain:
   - collapse cosmology
   - symbolic philosophy
   - consciousness
-claim_confidence: core
+claim_confidence: rejected
 created: 2026-04-23
-updated: 2026-04-23
+updated: 2026-10-02
 ---
 
 # Collapse Constraint And Relation Are One Operation
+
+> [!warning] Rejected cross-domain identity formulation — 2026-10-02
+> Eric corrected the assistant: "they're not the same operation - they're victims of the same circumstances". The current account is [[Different Operations Are Subject To The Same Circumstances]]. The text below preserves the earlier compiled formulation and its attribution history; it must not be presented as his current position. This rejection concerns the claim of identical operations across domains and does not automatically reject every subsidiary proposition about relation, constraint, or information.
 
 ## Claim
 
@@ -34,10 +37,13 @@ This is not merely an analogy that appears in different domains. The same operat
 
 ## Evidence Or Support
 
-- User clarification, 2026-04-23.
+- Historical attribution in the earlier compiled note: user clarification, 2026-04-23. The explicit October 2 correction supersedes this page's cross-domain identity characterization.
+- Current position: [[Different Operations Are Subject To The Same Circumstances]].
 - Related to [[Information Begins At First Relation]], [[Collapse From Pure Probability]], and [[Meaning Increases Through Constraint Until Resolution Limit]].
 
 ## Revision Or Falsification Conditions
+
+The author has rejected the literal cross-domain identity formulation. The criterion below is retained as historical text, not as an outstanding demand that Eric defend that formulation.
 
 This claim would need revision if actual information could exist without relation, or if constraint could occur without relating one thing to another.
 

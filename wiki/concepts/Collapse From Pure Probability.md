@@ -6,20 +6,20 @@ domain:
   - consciousness
   - symbolic philosophy
 created: 2026-04-23
-updated: 2026-04-23
+updated: 2026-10-02
 ---
 
 # Collapse From Pure Probability
 
 ## Definition
 
-The literal operation by which pure potential is constrained through relation into actual information.
+The proposed cosmological actualization of pure potential as constrained relational information.
 
 ## Explanation
 
-Collapse is not merely an analogy across levels. It is one operation appearing at different scales. Constraint is collapse. Relation is required for constraint. Nothing can be constrained without relation.
+In the cosmological account, pre-geometric potential actualizes as relational structure. [[Information Begins At First Relation]] records the associated claim that actual information begins with relation.
 
-At the symbolic level, possibility collapses into transmissible signal. At the consciousness level, undifferentiated process collapses into self and not-self. At the cosmological level, pre-geometric potential collapses into relational structure. These are scale-specific appearances of the same operation.
+Related discussions concern possibility becoming transmissible signal and the self/not-self distinction in life and consciousness. Eric's current cross-domain claim is [[Different Operations Are Subject To The Same Circumstances]]: these different operations share the fundamental ability of relation and constraint to create complexity. The shared capacity does not identify their mechanisms with one another. [[The First Cut Begins At Life Not Matter]] preserves the separate threshold for the self/not-self distinction.
 
 ## Appears In
 
@@ -29,7 +29,7 @@ At the symbolic level, possibility collapses into transmissible signal. At the c
 
 ## Related Concepts
 
-- [[Collapse Constraint And Relation Are One Operation]]
+- [[Different Operations Are Subject To The Same Circumstances]]
 - [[Meaning Through Subtraction]]
 - [[Analog Substrate]]
 - [[Consciousness As The First Cut]]
@@ -37,4 +37,9 @@ At the symbolic level, possibility collapses into transmissible signal. At the c
 
 ## Notes
 
-Future work should distinguish mechanisms by level without downgrading the operation into mere analogy.
+> [!note] Authorial correction — 2026-10-02
+> Eric corrected the earlier cross-domain identity formulation: "they're not the same operation - they're victims of the same circumstances". [[Collapse Constraint And Relation Are One Operation]] is retained as a rejected historical claim. This changes the cross-domain interpretation without by itself rejecting the cosmological actualization claim.
+>
+> He then specified the commonality: "what they share is the fundamental ability of relation and constraint to create complexity." This is a capacity claim, not a claim that more constraint always means more complexity.
+
+Future work should specify what complexity means here, the conditions and scope of this capacity, and the distinct mechanisms through which it operates.

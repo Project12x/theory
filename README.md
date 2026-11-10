@@ -6,6 +6,7 @@ This repository is meant to hold more than finished essays. It is a map of a wor
 
 ## How To Read This Repo
 
+- [BIOGRAPHY.md](BIOGRAPHY.md) — who the author is and why this repo exists the way it does.
 - Start with [wiki/index.md](wiki/index.md) for the Obsidian/Karpathy-style compiled wiki.
 - Use [AGENTS.md](AGENTS.md) for the wiki schema and ingest/query rules.
 - Use [catalog/INDEX.md](catalog/INDEX.md) as the earlier catalog layer; it is gradually superseded by `wiki/`.

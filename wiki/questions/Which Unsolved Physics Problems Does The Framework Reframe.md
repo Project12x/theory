@@ -6,7 +6,7 @@ domain:
   - formal physics program
 claim_confidence: mixed
 created: 2026-04-23
-updated: 2026-04-23
+updated: 2026-10-02
 ---
 
 # Which Unsolved Physics Problems Does The Framework Reframe
@@ -17,7 +17,7 @@ The framework makes broad ontological claims. A useful test is whether those cla
 
 Reference checklist: [List of unsolved problems in physics](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics).
 
-This question should be read together with [[Major Physics Frameworks Are Resolution-Dependent Partial Truths]], since part of the method here is asking whether different successful theories are describing different resolution-layers of the same deeper mechanism.
+This question should be read together with [[Major Physics Frameworks Are Resolution-Dependent Partial Truths]] and [[Different Operations Are Subject To The Same Circumstances]]. Part of the method is asking whether and how different successful theories illuminate relation and constraint's capacity to create complexity through distinct mechanisms at different resolutions.
 
 ## Problems The Framework Most Directly Reframes
 
@@ -51,7 +51,9 @@ The framework does not solve neutrino masses yet, but it may have the beginnings
 
 ### Theory of Everything
 
-At the philosophical level, the framework claims a single operation underlies multiple domains: [[Collapse Constraint And Relation Are One Operation]]. That is a serious unification claim, though not yet a mathematical Theory of Everything in the physicist's sense.
+At the philosophical level, [[Different Operations Are Subject To The Same Circumstances]] connects domains through the capacity of relation and constraint to create complexity while preserving distinct operations. The open questions concern how that capacity is realized through different mechanisms, under which conditions, and what complexity means in the comparison. This remains a philosophical research claim, not yet a mathematical Theory of Everything in the physicist's sense.
+
+**Author correction, 2026-10-02:** Eric said, "they're not the same operation - they're victims of the same circumstances", rejecting the assistant's literal-identity characterization of physical, symbolic, and cognitive processes. He then clarified: "what they share is the fundamental ability of relation and constraint to create complexity." [[Collapse Constraint And Relation Are One Operation]] remains a rejected historical record. The clarified claim concerns a capacity; it supplies neither a law of inevitable or continually increasing complexity nor a precise technical definition of complexity.
 
 ## Problems The Framework Partially Touches
 
@@ -102,5 +104,6 @@ The framework is weakest where physics demands precise quantitative derivation r
 - [[Dark Energy And Dark Matter Are Frontier Actualization Effects]]
 - [[How Could Neutrino Masses Arise In The Framework]]
 - [[Universe And Black Holes Share One Structure]]
-- [[Collapse Constraint And Relation Are One Operation]]
+- [[Different Operations Are Subject To The Same Circumstances]]
+- [[Collapse Constraint And Relation Are One Operation]] — rejected historical characterization.
 - [[Major Physics Frameworks Are Resolution-Dependent Partial Truths]]

@@ -2,7 +2,7 @@
 type: index
 status: active
 created: 2026-04-23
-updated: 2026-07-01
+updated: 2026-10-02
 ---
 
 # Wiki Index
@@ -33,10 +33,10 @@ This is the compiled Obsidian interface for the philosophy repo.
 | Page | Summary | Category |
 | --- | --- | --- |
 | [[Empirical Magic]] | Symbolic manipulation that produces observable effects in physical reality. | concept |
-| [[Form Is Information]] | Physical configuration itself encodes the conditions and constraints that produced it. | concept |
+| [[Form Is Information]] | Information in physical configuration and relational state, including Eric's data example and the distinction between stored patterns and carrier mass-energy. | concept |
 | [[Reading As Physical Pattern Matching]] | Reading a constraint means physical interaction or pattern match before cognition. | concept |
 | [[Meaning Through Subtraction]] | Meaning emerges by discarding possibility into constrained transmissible signal. | concept |
-| [[Meta-Symbolic Constraint]] | Internal constraint pattern that makes reality manipulable before external action. | concept |
+| [[Meta-Symbolic Constraint]] | Internal patterns enabling action, with Eric's clarified meta-level extension to relations and constraints within ideas and systems of thought. | concept |
 | [[Constraint As Information]] | Information increases as possibility is constrained into actionable specificity. | concept |
 | [[Primordial Power Taming]] | Consciousness constrains natural powers into repeatable usable causal systems. | concept |
 | [[Claims Changed Practices Succeeded]] | Historical pattern where failed claims are shed while successful operations continue. | concept |
@@ -51,9 +51,9 @@ This is the compiled Obsidian interface for the philosophy repo.
 | [[Instinct To Consciousness Gradient]] | Consciousness differs from instinct by degree of symbolic constraint and world-model manipulation. | concept |
 | [[Pattern Locking]] | Stabilization of a symbolic world-model through social and environmental reinforcement. | concept |
 | [[Pattern Breaking]] | Disruption, revision, or destabilization of existing symbolic/self patterns. | concept |
-| [[Analog Substrate]] | Pre-geometric unconstrained potential prior to rendered relational structure. | concept |
+| [[Analog Substrate]] | Pre-geometric pure unconstraint, described by Eric as maximum data with no information and compared to extreme white noise; technical interpretation remains open. | concept |
 | [[Metaverse]] | Larger ontology containing universe-like structures separated by information boundaries. | concept |
-| [[Collapse From Pure Probability]] | Possibility becoming constrained actuality across physical, cognitive, symbolic, and cultural scales. | concept |
+| [[Collapse From Pure Probability]] | Proposed cosmological actualization of unconstrained potential as relational information, connected to distinct operations in other domains. | concept |
 | [[Resolution Limit]] | Point where additional constraint starts destroying meaningful distinctions instead of extracting meaning. | concept |
 | [[Relational Update Rate]] | Finite rate at which pure potential becomes actual information across the Planck length. | concept |
 | [[Quantization Noise Floor]] | Speculative identification of `h` as the minimum stable resolution of rendered actuality. | concept |
@@ -64,7 +64,8 @@ This is the compiled Obsidian interface for the philosophy repo.
 | Page | Summary | Category |
 | --- | --- | --- |
 | [[Subtraction And Compression]] | Structure and meaning emerge through selective reduction of possibility. | thread |
-| [[Collapse Across Scales]] | The same collapse operation appears across cosmology, consciousness, symbols, and civilization. | thread |
+| [[Collapse Across Scales]] | Different operations across domains connected by the capacity of relation and constraint to create complexity. | thread |
+| [[Natural Philosophy As Relational Actualization]] | Provisional synthesis of relation, time, persistence, boundaries, and life, separating authorial commitments from AI proposals. | thread |
 | [[Symbols As Physical Infrastructure]] | Shared ideas require physical carriers and operational maintenance. | thread |
 | [[From Philosophy To Formalization]] | Movement from intuitive worldview into claims, tests, and mathematical structures. | thread |
 | [[Sigil Magic To LLMs]] | Unbroken symbolic lineage from sigil-like forms through programming into LLMs. | thread |
@@ -108,16 +109,17 @@ This is the compiled Obsidian interface for the philosophy repo.
 | [[Analog Unquantized Potential Prevents Universes From Touching]] | Speculative core claim that universes cannot touch because unquantized analog potential between lattices is effectively infinite. | claim |
 | [[Causality Emerges From Pure Causal Possibility]] | Core claim that causality itself emerges from pure causal possibility as structure begins collapsing into relation. | claim |
 | [[There Was No Temporal Before The First Relation]] | Core claim that the first relation and the first moment are the same event, so pre-existence is not temporal. | claim |
-| [[C Is Relational Update Rate]] | Core claim that `c` is the rate at which pure potential becomes actual information across the Planck length. | claim |
+| [[C Is Relational Update Rate]] | `c` as actualization-front speed; quanta tentatively identified with indivisible actualizations producing a universal minimum length beyond three dimensions. | claim |
 | [[The Second Law Is The One-Way Character Of Collapse]] | Core claim that entropy increase is the irreversible accumulation of actualized relation and the spending of usable gradients. | claim |
-| [[Information Begins At First Relation]] | Core claim that information begins when pure potential is constrained into this-in-relation-to-that. | claim |
-| [[Collapse Constraint And Relation Are One Operation]] | Core claim that collapse, constraint, and relation are one literal operation across levels. | claim |
+| [[Information Begins At First Relation]] | Core claim that actual information begins with first relation; even first actuality relates to the previous "nothing," excluding relationless existence. | claim |
+| [[Different Operations Are Subject To The Same Circumstances]] | Core claim that different operations share the fundamental capacity of relation and constraint to create complexity; conditions and scope remain open. | claim |
+| [[Collapse Constraint And Relation Are One Operation]] | Rejected historical formulation of cross-domain literal identity, superseded by Eric's shared-circumstances clarification. | claim |
 | [[Constraint Creates Energetic Binding]] | Core claim that highly constrained stable states can be deeply energetically bound. | claim |
 | [[Ideas Are Physical Brain Patterns]] | Core claim that ideas are physical brain patterns matching symbolic mental constraints. | claim |
 | [[Practice Energetically Feeds Brain Patterns]] | Core claim that practice strengthens symbolic and neural patterns through energetic repetition. | claim |
 | [[Entityhood Is A Gradient Of Constraint]] | Core claim that patterns become entity-like by accumulating constraints, energy, participation, and causal reach. | claim |
 | [[CHPE Is A Formalization Branch]] | CHPE should be read as one formal attempt to operationalize the cosmology, not the whole philosophy. | claim |
-| [[Major Physics Frameworks Are Resolution-Dependent Partial Truths]] | Core methodological claim that major physics theories are partial truths at different scales or projections. | claim |
+| [[Major Physics Frameworks Are Resolution-Dependent Partial Truths]] | Eric's proposal that hypergraph reality admits apparently conflicting descriptions at different scales and dimensions; compatibility still requires connecting the descriptions. | claim |
 | [[Morality Is A Symbolic Entity Not A Natural Law]] | Core claim that ethics exists only as social-scale function and symbolic entity; moral truth is scale-bounded, with no universal moral ledger. | claim |
 | [[The First Cut Begins At Life Not Matter]] | Core claim that the self/not-self cut grounding consciousness begins with life (boundary plus communication), not matter; human consciousness is the same operation elaborated through language. Not panpsychism. | claim |
 | [[Truth Of A Claim Is Its Claimed Effect]] | Core claim that a claim's truth tracks only its claimed effect, not the operation's other effects; makes the real/fake criterion two-place and truth physical. | claim |
@@ -128,6 +130,9 @@ This is the compiled Obsidian interface for the philosophy repo.
 | --- | --- | --- |
 | [[Can Consciousness Be Externally Verified]] | Whether recursive self-reference can be distinguished from symbolic imitation. | question |
 | [[What Would Falsify Collapse Cosmology]] | Conditions that would force revision of the physics-facing layer. | question |
+| [[What Merit Does The Natural Philosophy Have]] | Provisional philosophical merit assessment, distinguishing a coherent direction of explanation from unresolved ontological arguments and physical mechanisms. | question |
+| [[Can Disparate Theories Support One Relational Ontology]] | Cumulative ontological argument, Wolfram's confirmed role as a catalyst for writing, and a retrieval guide to earlier theory references. | question |
+| [[Can First Actualization Quantize Space]] | Geometry, quantization, and nucleation comparisons, extended to quantum speed limits and Eric's proposed universal minimum length beyond three dimensions. | question |
 | [[Which Unsolved Physics Problems Does The Framework Reframe]] | Comparison note mapping the framework against major open problems in physics. | question |
 | [[How Could Neutrino Masses Arise In The Framework]] | Open mechanism note on neutrinos as weakly localized, higher-dimensional, oscillating knot-modes. | question |
 | [[Closest Neighbors To The Relational-Geometry Thesis]] | Comparison note sorting nearby thinkers and frameworks into very close, partial, and misleadingly similar. | question |
@@ -144,3 +149,6 @@ This is the compiled Obsidian interface for the philosophy repo.
 | [[Tone Combination Can Return To White Noise]] | Example of structure becoming noise again when tones exceed resolution. | example |
 | [[Work Requires Difference Across Nodes]] | Example showing usable work/current requires relation, difference, or gradient. | example |
 | [[Nuclear Splitting Shows Binding Energy]] | Example showing stable constrained states can contain deep binding energy. | example |
+| [[Coca-Cola Phase Change Inspired The Crystallization Idea]] | Eric's account of the freezer-drink observation that sparked the crystallization idea, distinguished from Wolfram's encouragement to write. | example |
+| [[Reverse Minesweeper As First Relation]] | Eric's first-bit analogy, explicitly without pre-existing cells: the existence of the one is what quantizes space. | example |
+| [[Unshared Work As Born-Dormant Symbolic Entity]] | Reflexive example: finished, never-transmitted work as maximum binding energy with zero participation; entityhood begins at first transmission. | example |
