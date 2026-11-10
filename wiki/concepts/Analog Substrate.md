@@ -4,7 +4,7 @@ status: developed
 domain:
   - collapse cosmology
 created: 2026-04-23
-updated: 2026-10-02
+updated: 2026-11-10
 ---
 
 # Analog Substrate
@@ -35,10 +35,50 @@ In [[Reverse Minesweeper As First Relation]], Eric explicitly excludes pre-exist
 
 The white-noise image is an analogy unless further specified. Literal stochastic noise has defined values and statistical structure; applying that description to pure unconstraint would introduce assumptions needing an account. In Shannon's theory, uncertainty over a fixed finite set is greatest when its outcomes are equally probable; this does not mean zero information or establish that pure unconstraint is a physical noise process. See [Shannon, A Mathematical Theory of Communication (1948)](https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf).
 
+### Clarifications Of 2026-11-10
+
+Eric made these statements while correcting the AI-written [[Realization Ontology Working Summary v2]]. The full sequence is in [the session record](../../research/2026-11-10%20Root%20Clarifications%20And%20Ontology%20Assessment.md).
+
+Not symmetric:
+
+> the substrate is not symmetric.
+
+This rejects the summary's description of the substrate as "a symmetric maximum that must break".
+
+Not existing before time:
+
+> the substrate does not exist before time - it is the act crystalization that brings it into existence.
+
+Possibility, not a thing:
+
+> the possibility exists in a metastable fluid state - that is not a thing - it is the possibility for a thing - for anything in fact.
+
+Undivided and without dimensions:
+
+> the unrelated possibility is one thing that takes up all of known existence in that moment - which itself has no space or time dimensions yet.
+
+Information and entropy:
+
+> the monistic whole is maximal information - a pure state of entropy
+
+> shannon also agrees that maximal information is NO information, as it lack a relative position
+
+**Tensions to keep visible:**
+
+- "Metastable fluid state" here against "superstable fluid" on 2026-10-02. See [[Must The First Relation Occur]].
+- "Does not exist before time" against "the possibility exists". Eric's qualifier, that possibility "is not a thing", reconciles them in part.
+- "Not a thing" against "one thing". Read together, "one" most plausibly means undivided; that reading is the assistant's.
+- "A pure state of entropy" against entropy being zero at the root in the v2 summary. "Monistic whole" takes up the assistant's term.
+
+**AI interpretation, provisional:** the Shannon statement agrees with the caution above. Shannon's measure applies to a selection among distinguishable alternatives; with none, it is undefined, not maximal or zero. The assistant proposed: "At the root, information is undefined: there are no alternatives to select among. The first division creates the first alphabet, and entropy is counted from there, always relative to the possibility it divides." Eric replied: "yes! that makes sense". Treat this wording as likely, not core, until he restates it. The attribution of the view to Shannon is Eric's reading; Shannon set meaning aside and did not state it in those terms.
+
+The assistant also proposed that the root and the summary's "Layer 2" are the same kind (possibility unconditioned, and possibility conditioned by the record), and used the labels monism and priority monism. Eric has not adopted either.
+
 ## Appears In
 
 - [[The Unbroken Line]]
 - [[Cosmological Signal Processing]]
+- [[Realization Ontology Working Summary v2]]
 
 ## Related Concepts
 

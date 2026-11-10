@@ -28,6 +28,8 @@ This preserves the concrete observation behind the crystallization idea associat
 
 **AI interpretation:** a rapidly changing fluid supplied an image for the emergence of organized structure. Eric's later explicit formulation is conditional: "The liquid can remain undifferentiated, but once a first relation forms, it cannot resist the resulting phase shift."
 
+On 2026-11-10 Eric returned to the image: the root "is like the cola in my example - it cannot stay stable as a fluid. it needs to phase shift and it only takes one pertubation to start the whole thing." This reads more strongly than the conditional formulation; the difference is tracked in [[Must The First Relation Occur]].
+
 The first relation's origin remains open, as recorded in [[What Merit Does The Natural Philosophy Have]]. The observation does not specify whether a proposed preactualization state has thermal or quantum fluctuations, nor does the cosmological identification in [[C Is Relational Update Rate]] assign that speed to the drink's phase change.
 
 ## Related Pages

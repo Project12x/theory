@@ -7,7 +7,7 @@ domain:
   - formal physics program
 claim_confidence: suspect
 created: 2026-04-23
-updated: 2026-10-02
+updated: 2026-11-10
 ---
 
 # AI-Injected Claim Review Queue
@@ -41,4 +41,27 @@ The current source documents contain a mixture of Eric's intended ideas, AI-orga
 - Regional/non-uniform expansion variation: rejected as current claim on 2026-04-23.
 - Any CHPE mathematical target or tolerance: AI-assisted formal scaffold.
 - Any strongly personalized language that presents motives, certainty, or identity claims beyond Eric's own intended framing.
+
+## Added 2026-11-10
+
+Eric noted of this vault: "some of it, like any attempts at formalization like the CHPE doc, are heavily ai influenced".
+
+From [[Realization Ontology Working Summary v2]], an AI-written summary whose first section is headed "CORE COMMITMENTS (yours)":
+
+- Every item in its sections 1 and 2 is suspect until Eric affirms it individually.
+- Substrate as "a symmetric maximum that must break": rejected by Eric on 2026-11-10 ("the substrate is not symmetric").
+- "The three axioms provably yield" special and general relativity (2.11): overstated; each cited derivation needs further assumptions.
+- Realized structure as a Poisson-irregular glass, not a lattice: unconfirmed, and differs from [[Primordial Crystal Lattice Is The Maximum Low-Energy State]].
+- One global front with a preferred foliation: unconfirmed, and differs from the earlier local-update clarification.
+- Everpresent Λ as candidate inflation; mass as lag behind the front; constants as quench noise: unconfirmed.
+
+From the 2026-11-10 session, AI proposals Eric has not adopted:
+
+- "To be a thing is to be constrained" as a rewording of relational existence.
+- The root and the summary's Layer 2 as the same kind.
+- A "tendency toward realization" as the framework's primitive.
+- The labels monism and priority monism. Eric used "monistic whole" once after the assistant introduced it.
+- The persistence argument ("staying the same is a relation"). Eric: "something i need to explore". See [[Must The First Relation Occur]].
+
+Accepted in passing, recorded as likely: information is undefined at the root and counted from the first division. See [[Analog Substrate]].
 

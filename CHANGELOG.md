@@ -8,6 +8,9 @@ The format is based on Keep a Changelog.
 
 ### Changed
 
+- Recorded Eric's 2026-11-10 statements about the root (not symmetric; not existing before time; possibility that is not a thing; undivided and without dimensions; maximal information as no information) in the affected pages, with their tensions against the 2026-10-02 record left visible. His "metastable" and "must happen" are not treated as superseding "superstable" and "can remain", because he has not said which he intends; resolving it silently would put words in his mouth either way.
+- Ingested the AI-written Realization Ontology summary of 2026-11-09 as a suspect source and preserved it verbatim under `raw/sources/`. Its first section is headed "CORE COMMITMENTS (yours)" by another assistant; the review queue now lists its claims so that heading cannot turn them into doctrine. One was already rejected by Eric.
+- Added a question page on whether the first relation must occur, and a dated research record of the session. The record notes that the assistant re-offered a persistence argument this vault had marked superseded, so a later reader does not take the repetition as fresh support.
 - Preserved Eric's tentative universal minimum length extending beyond three dimensions and connected the unresolved update duration to quantum-speed-limit research, distinguishing system-dependent transition bounds and projected distances from the stronger universal claim.
 - Recorded Eric's tentative identification of quanta with indivisible actualization steps expressed as `c` times elapsed time, superseding the wholly unadopted status of that proposed bridge while keeping step duration and the physical meaning of Planck scales open.
 - Preserved Eric's intuition that `c` causes spatial quantization, connecting it to the actualization-front claim while distinguishing finite propagation speed from an independently justified discrete step and labeling a local-update example as hypothetical.

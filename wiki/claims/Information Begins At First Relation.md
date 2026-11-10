@@ -6,7 +6,7 @@ domain:
   - symbolic philosophy
 claim_confidence: core
 created: 2026-04-23
-updated: 2026-10-02
+updated: 2026-11-10
 ---
 
 # Information Begins At First Relation
@@ -66,6 +66,7 @@ This makes information prior to cognition. Consciousness can later read, symboli
 - Eric's October 2, 2026 clarification about pure unconstraint, maximum data, and no information, quoted in [[Analog Substrate]].
 - Eric's subsequent October 2, 2026 formulation of possibility and relational existence, quoted in the Claim section above.
 - Eric's further clarification that the first actuality relates to the previous "nothing," also quoted above.
+- Eric's 2026-11-10 statement, "shannon also agrees that maximal information is NO information, as it lack a relative position", quoted with its scope in [[Analog Substrate]]. He also accepted ("yes! that makes sense") AI wording under which information is undefined at the root and counted from the first division; that acceptance is recorded as likely, not core.
 - Related to [[Form Is Information]], [[Reading As Physical Pattern Matching]], and [[Collapse From Pure Probability]].
 
 ## Revision Or Falsification Conditions

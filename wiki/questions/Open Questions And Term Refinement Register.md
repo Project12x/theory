@@ -10,7 +10,7 @@ domain:
   - natural philosophy
 claim_confidence: mixed
 created: 2026-06-24
-updated: 2026-10-02
+updated: 2026-11-10
 ---
 
 # Open Questions And Term Refinement Register
@@ -356,6 +356,15 @@ Sharpened 2026-07-01:
 - Black-hole information: adopt holographic complementarity (interior encoded on the horizon from our side; full region from its own side) and retire "reabsorption," or keep reabsorption and accept the collision with the Page-curve result — which?
 - `h` naming: settle the minimum-length primitive (`λ`, with `c = λ/τ`) as distinct from both the Planck constant `ħ` and the derived Planck length `ℓ_P`; assign the action-quantum axis (`ħ`) its own place in the ADC picture.
 - Reading debt that would equip these: Volovik (analog gravity) for the `c` / emergent-Lorentz claim; the islands / Page-curve literature for the black-hole information claim.
+
+Added 2026-11-10:
+
+- Term: is the root "superstable" (2026-10-02) or "metastable" (2026-11-10)? The words point in opposite directions.
+- Must the first relation occur, or can the root remain? See [[Must The First Relation Occur]].
+- Is staying the same a relation? Eric: "something i need to explore".
+- Does "the possibility for a thing - for anything in fact" mean anything consistent, or anything at all?
+- Is the realized structure a lattice or an irregular glass? Raised by [[Realization Ontology Working Summary v2]].
+- Missing page: Eric referred to "my positions and theories on the origin of language itself being a constraint event". No page states this theory; it should be written from his words.
 
 ## General Philosophy Register
 

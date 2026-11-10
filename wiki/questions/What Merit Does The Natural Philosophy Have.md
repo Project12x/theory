@@ -68,6 +68,12 @@ Eric asked: "what could cause the nucleation in the preactualization state? that
 
 The central unresolved distinction is whether "unconstrained" excludes only actualized spacetime relations or also excludes every underlying rule, distinction, and quantum structure. No answer is assigned to Eric here. The identified propagation speed `c` does not by itself choose between these initiation proposals.
 
+### Later statements on onset — 2026-11-10
+
+Eric described the root as "a metastable fluid state" that "cannot stay stable as a fluid" and said the perturbation "must happen", then withdrew the temporal reason he had given for it. These statements sit in tension with "superstable fluid" and "can remain undifferentiated" above. Neither set is treated as superseding the other until Eric says so. The question is tracked in [[Must The First Relation Occur]].
+
+In the same session the assistant re-offered a persistence argument of the kind marked superseded above, without knowing this page's history. Eric's response was that it is "something i need to explore". It remains unadopted.
+
 ### Assessment — AI interpretation, not an authorial commitment
 
 The core has philosophical merit as an organizing proposal. Treating objects and fields as configurations makes organization central to their identity. [[There Was No Temporal Before The First Relation]] also avoids explaining the origin of time by placing it inside an earlier interval. These are substantive conceptual moves, although neither establishes the full cosmology.
@@ -120,6 +126,8 @@ The onset/selection resolution in [the July clarification record](../../research
 - [[Primordial Crystal Lattice Is The Maximum Low-Energy State]]
 - [[What Would Falsify Collapse Cosmology]]
 - [[Open Questions And Term Refinement Register]]
+- [[Must The First Relation Occur]]
+- [[Realization Ontology Working Summary v2]]
 
 ## Possible Next Steps
 

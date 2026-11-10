@@ -2,7 +2,7 @@
 type: index
 status: active
 created: 2026-04-23
-updated: 2026-10-02
+updated: 2026-11-10
 ---
 
 # Wiki Index
@@ -16,6 +16,7 @@ This is the compiled Obsidian interface for the philosophy repo.
 | [[The Unbroken Line]] | Original authorial philosophical spine connecting symbolic operation, civilization, consciousness, AI, and collapse cosmology. | source |
 | [[CHPE]] | AI-assisted formalization branch based on Eric's direction, using labeled hypergraph rewriting, Hilbert spaces, observables, and test criteria. | source |
 | [[Cosmological Signal Processing]] | Original authorial compact signal-processing statement of the cosmology: universe as emergent ADC hypergraph. | source |
+| [[Realization Ontology Working Summary v2]] | AI-written 2026-11-09 summary restating the cosmology as a realization front at `c`; all claims suspect until Eric affirms them, one already rejected. | source |
 
 ## Domains
 
@@ -132,6 +133,7 @@ This is the compiled Obsidian interface for the philosophy repo.
 | [[What Would Falsify Collapse Cosmology]] | Conditions that would force revision of the physics-facing layer. | question |
 | [[What Merit Does The Natural Philosophy Have]] | Provisional philosophical merit assessment, distinguishing a coherent direction of explanation from unresolved ontological arguments and physical mechanisms. | question |
 | [[Can Disparate Theories Support One Relational Ontology]] | Cumulative ontological argument, Wolfram's confirmed role as a catalyst for writing, and a retrieval guide to earlier theory references. | question |
+| [[Must The First Relation Occur]] | Whether onset is necessary or only possible: Eric's "can remain" and "superstable" of 2026-10-02 against "must happen" and "metastable" of 2026-11-10, with the unadopted persistence argument. | question |
 | [[Can First Actualization Quantize Space]] | Geometry, quantization, and nucleation comparisons, extended to quantum speed limits and Eric's proposed universal minimum length beyond three dimensions. | question |
 | [[Which Unsolved Physics Problems Does The Framework Reframe]] | Comparison note mapping the framework against major open problems in physics. | question |
 | [[How Could Neutrino Masses Arise In The Framework]] | Open mechanism note on neutrinos as weakly localized, higher-dimensional, oscillating knot-modes. | question |

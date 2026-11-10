@@ -5,7 +5,7 @@ domain:
   - collapse cosmology
 claim_confidence: core
 created: 2026-04-23
-updated: 2026-10-02
+updated: 2026-11-10
 ---
 
 # There Was No Temporal Before The First Relation
@@ -18,6 +18,9 @@ There was no temporal "before" the first relation. The first relation and the fi
 
 > [!warning] Later clarification (2026-10-02)
 > Eric now allows the unconstrained fluid to remain undifferentiated and says that once a first relation forms it cannot resist the resulting phase shift. Earlier instability language below should not be taken to establish unavoidable onset or to override this clarification. He has not explicitly revised the claim that time begins with first relation. How to express "can remain" without implying elapsed time is still open. See [[What Merit Does The Natural Philosophy Have]].
+
+> [!note] Reaffirmed (2026-11-10)
+> Eric restated the claim: "Time does not start until relation starts, before that, there is not time." He also said: "the substrate does not exist before time - it is the act crystalization that brings it into existence." Later in the same session he wrote that the possibility "cannot stay metastable over galactic time", then withdrew the wording when the assistant pointed out that it reintroduces a prior duration: "sorry! shouldnt have mentioned time like that, its instinct, and you are right to push back". The claim stands. Whether onset is necessary without a temporal reason is tracked in [[Must The First Relation Occur]].
 
 If time is the causal tick of collapse, then time does not exist prior to the establishment of relation. It is a category mistake to imagine pure possibility sitting in time for some duration before the first collapse event.
 
@@ -35,6 +38,7 @@ This means the Big Bang should not be imagined as an event that happened after s
 ## Evidence Or Support
 
 - User clarification, 2026-04-23.
+- Eric's 2026-11-10 restatement and correction, quoted above and preserved in [the session record](../../research/2026-11-10%20Root%20Clarifications%20And%20Ontology%20Assessment.md).
 - Related to [[Time Is The Causal Tick Of Collapse]], [[Information Begins At First Relation]], and [[Causality Emerges From Pure Causal Possibility]].
 
 ## Revision Or Falsification Conditions
