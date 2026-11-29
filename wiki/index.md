@@ -17,6 +17,7 @@ This is the compiled Obsidian interface for the philosophy repo.
 | [[CHPE]] | AI-assisted formalization branch based on Eric's direction, using labeled hypergraph rewriting, Hilbert spaces, observables, and test criteria. | source |
 | [[Cosmological Signal Processing]] | Original authorial compact signal-processing statement of the cosmology: universe as emergent ADC hypergraph. | source |
 | [[Realization Ontology Working Summary v2]] | AI-written 2026-11-09 summary restating the cosmology as a realization front at `c`; all claims suspect until Eric affirms them, one already rejected. | source |
+| [[Natural Philosophy In Erics Words]] | Eric's own statements on the natural philosophy, compiled 2026-11-29 in prose without equations, each quoted and dated; summaries by an assistant. | source |
 
 ## Domains
 
@@ -124,6 +125,11 @@ This is the compiled Obsidian interface for the philosophy repo.
 | [[Morality Is A Symbolic Entity Not A Natural Law]] | Core claim that ethics exists only as social-scale function and symbolic entity; moral truth is scale-bounded, with no universal moral ledger. | claim |
 | [[The First Cut Begins At Life Not Matter]] | Core claim that the self/not-self cut grounding consciousness begins with life (boundary plus communication), not matter; human consciousness is the same operation elaborated through language. Not panpsychism. | claim |
 | [[Truth Of A Claim Is Its Claimed Effect]] | Core claim that a claim's truth tracks only its claimed effect, not the operation's other effects; makes the real/fake criterion two-place and truth physical. | claim |
+| [[Potentiad Lattice And Front]] | Core: the potentiad shares maximum and minimum in one state outside time; the lattice is their difference, in time; the front is what lies between. | claim |
+| [[Gravity Is Sampling Pressure]] | Core: gravity is a bandwidth limit of the hypergraph sampling; matter uses up bandwidth where it is; the fronts are limits of sampling. | claim |
+| [[The Tick Is Local And Locked]] | Core: ticks arise locally and lock together, giving one shared rate without a shared "now". | claim |
+| [[Black Holes Grow In Proportion To The Universe]] | Speculative core claim that a black hole grows in step with the universe whatever matter is present; evidence split. | claim |
+| [[Antiparticles Are Reversed-Phase Chords]] | Core: an antiparticle is its partner's chord with the phase running the other way round; with a likely, assistant-suggested answer on matter over antimatter. | claim |
 
 ## Questions
 
@@ -141,6 +147,7 @@ This is the compiled Obsidian interface for the philosophy repo.
 | [[AI-Injected Claim Review Queue]] | Claims or phrasings that may have been introduced or overstated by AI organization and need Eric confirmation. | question |
 | [[How Should The Repo Eventually Split]] | Future separation of philosophy, AI/civilization, and physics formalization branches. | question |
 | [[Open Questions And Term Refinement Register]] | Durable register of open questions and terms needing refinement across natural philosophy and general philosophy. | question |
+| [[Does A Black Hole Puncture Through]] | Eric's open fork: a true hole to the potentiad, which must then spawn a universe, or an endless approach leaving only near-nonspace. | question |
 
 ## Examples
 

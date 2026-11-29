@@ -5,7 +5,7 @@ domain:
   - collapse cosmology
 claim_confidence: core
 created: 2026-04-23
-updated: 2026-04-23
+updated: 2026-11-29
 ---
 
 # Cosmic Horizon And Black Hole Horizon Are The Same Boundary
@@ -25,6 +25,13 @@ In this stronger reading, a black hole, especially a supermassive one, is the co
 What exists beyond such a pure information boundary is not in our universe, even if it exists in the larger metaverse.
 
 The cosmic horizon is not the edge of an object expanding into pre-existing external space. It is the expansion of actualization. Inverse language about "expanding into space" only makes sense as a description of the other-side orientation of the same boundary, not as motion of our universe through an outside container.
+
+> [!note] Confirmed, with opposite pressure gradients (2026-11-29)
+> The claim sentence was read back to Eric. He answered: "Exactly like that - but likely with negative and positive pressure gradients." On 2026-11-28 he had said: "the front is at the edge of the universe, and at the event horizon of black holes, in opposite negative and positive pressure directions", and "the front at the black hole horizon is running in reverse of the cosmic front".
+> 
+> Before answering he described two visions of the horizon: "picture reality expanding out in the 4th dimension - time from a point - a hypersphere of sorts - but its not exploding out from the point - it is expanding into the point from the shell and its exhaust is time. The other, is that the expansion is happening in a hyperfoamy hypersphere - and the horizon is always available to the observer." Asked where an observer stands in the first: "i dont know why they are mutually exclusive - i think vision one would be perceptually vision two."
+> 
+> He also said on 2026-11-28 that "the cosmic horizon is obviously a real edge further out", so "cosmic horizon" in this page's title may name a nearer boundary than the edge he means. See `research/2026-11-29 Statements Walk.md`.
 
 ## Implications
 

@@ -5,7 +5,7 @@ domain:
   - collapse cosmology
 claim_confidence: core
 created: 2026-04-23
-updated: 2026-04-23
+updated: 2026-11-29
 ---
 
 # Analog Unquantized Potential Prevents Universes From Touching
@@ -19,6 +19,9 @@ Two universes can never touch because the "space" between them is analog and unq
 Universes are actualized lattices: quantized relational structures. Between such lattices is not empty spatial distance inside a common container. It is unconstrained analog potential. Because it is unquantized, it is not divided into traversable relational steps. From the perspective of a lattice, that makes the separation effectively infinite.
 
 For two universes to touch, there would need to be a shared quantized relational structure between them. But the between-state is pure analog potential, not space, not distance, and not a bridge.
+
+> [!note] Confirmed (2026-11-29)
+> Read back to Eric: "yes, that one is mine". The same day: "there is also a 0 to 1 sampling state between the lattice and the potentiad itself", and "the potentiad exists outside of our universe". See `research/2026-11-29 Statements Walk.md`.
 
 ## Implications
 

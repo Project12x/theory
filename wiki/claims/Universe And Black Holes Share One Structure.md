@@ -5,7 +5,7 @@ domain:
   - collapse cosmology
 claim_confidence: core
 created: 2026-04-23
-updated: 2026-04-23
+updated: 2026-11-29
 ---
 
 # Universe And Black Holes Share One Structure
@@ -25,6 +25,9 @@ If there is an area of unconstraint, it becomes constrained and forms a lattice 
 Under the stronger version of the claim, our universe may be understood as expanding on the frontier of a black-hole structure when viewed from the inverse orientation. From our side this is cosmic self-actualization; from the opposite side it is black-hole frontier growth.
 
 This is reflected recursively at scale: the larger metaverse has a foamy/gel-like structural image, and that same pattern echoes inside any given universe, bounded by its own cosmic horizon.
+
+> [!note] Confirmed, in opposite directions (2026-11-29)
+> Read back to Eric: "yes, but in opposite directions - and that is what mathematics and observation shows". AI note on the second half, from memory and not checked: in the simplest textbook collapse the inside is an expanding universe run backward in time (Oppenheimer and Snyder, 1939), which supports a mirror relation in an idealised case; observation shows that the universe expands and that black holes exist, and does not reach inside a black hole. See `research/2026-11-29 Statements Walk.md`.
 
 ## Implications
 

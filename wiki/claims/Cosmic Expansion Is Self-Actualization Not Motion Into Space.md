@@ -5,7 +5,7 @@ domain:
   - collapse cosmology
 claim_confidence: core
 created: 2026-04-23
-updated: 2026-04-23
+updated: 2026-11-29
 ---
 
 # Cosmic Expansion Is Self-Actualization Not Motion Into Space
@@ -23,6 +23,9 @@ Space is produced by actualized relation. Therefore the universe cannot expand i
 This also means expansion is not neutral background growth. The horizon is continually producing new relation. As long as this process continues, the universe cannot settle into an absolutely final static equilibrium, because the boundary keeps generating fresh constraint.
 
 Under this framework, dark energy is not a separate substance or intrinsic property of empty space. It is the observable acceleration signature of this ongoing frontier actualization process.
+
+> [!note] Confirmed (2026-11-29)
+> The claim was read back to Eric: "yes, that one is mine exactly". The same day he described the universe as "not exploding out from the point - it is expanding into the point from the shell and its exhaust is time", and said "empty space under tension is the frontier actualizing". See `research/2026-11-29 Statements Walk.md`.
 
 ## Implications
 

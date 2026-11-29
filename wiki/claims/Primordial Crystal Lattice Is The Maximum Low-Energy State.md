@@ -5,7 +5,7 @@ domain:
   - collapse cosmology
 claim_confidence: core
 created: 2026-04-23
-updated: 2026-10-02
+updated: 2026-11-29
 ---
 
 # Primordial Crystal Lattice Is The Maximum Low-Energy State
@@ -21,6 +21,9 @@ In this framework, constraint creates energetic binding. A highly constrained st
 Its constraints define the smallest meaningful relational scale, the Planck length, and the causal update rate, `c`. Because this lattice is the maximum low-energy state, breaking it requires an extreme concentration of energy. Black holes are the places where that threshold is reached: constraint becomes so extreme that the lattice state breaks or inverts toward pure potential.
 
 At the same time, the lattice is not eternally superstable. The universe expands by actualizing new relation at its horizon in n dimensions. That ongoing generation of fresh relation means no truly final stable state can exist as long as the horizon continues to expand. The lattice is therefore a maximally stable accessible phase, not an absolutely frozen endpoint.
+
+> [!note] Confirmed, but not a rigid crystal (2026-11-29)
+> Read back to Eric: "yes, but its not a rigid crystal - its foamy and fractal." On 2026-11-28: "the planck length i will assume is the lowest energy geometric consonance in 4 dimensions", and "the universe isnt a sphere, its a 4 dimensional spheroid. more like a foamy bubble than a bubble". This answers, in his own words, the difference noted in [[Realization Ontology Working Summary v2]] between a lattice and an irregular structure. Whether the Google Doc's word "hyperbolic" also applies he left open: "I am not sure which applies better". See `research/2026-11-29 Statements Walk.md`.
 
 ## Implications
 

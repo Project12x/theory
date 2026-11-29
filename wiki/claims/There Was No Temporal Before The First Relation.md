@@ -5,7 +5,7 @@ domain:
   - collapse cosmology
 claim_confidence: core
 created: 2026-04-23
-updated: 2026-11-10
+updated: 2026-11-29
 ---
 
 # There Was No Temporal Before The First Relation
@@ -27,6 +27,15 @@ If time is the causal tick of collapse, then time does not exist prior to the es
 The pre-relational condition is not a waiting room. It has no sequence, no clock, and no elapsed duration. In an infinite medium of pure possibility, all possibilities are present at once. The instability of absolute non-relation therefore does not unfold over time. It resolves immediately at the first moment because the first moment is the first successful relation.
 
 This means the Big Bang should not be imagined as an event that happened after some period of pre-existence. It is the beginning of temporal existence itself.
+
+> [!note] The stateless medium is never in time (2026-11-29)
+> Eric, 2026-11-29, asked what the first perturbation is if nothing can fluctuate in a stateless medium: "The first perturbation doesnt happen in the stateless medium, and the stateless medium doesnt happen in spacetime. The best way I can explain it is that the stateless medium never exists in time, its existence is what creates the ability to differentiate between is and is not, and that differentiation is what is spacetime."
+> 
+> Asked whether "perturbation" was then a figure of speech: "I think that for the same reason a super cooled liquid cannot stay stable is my intuition."
+> 
+> Asked whether the prestate needs a trigger or goes on its own: "its both the ball in dip, and its the ball on a peak - the ball on the peak is a very good analogy - as the potentiad contains Maximum entropy, and maximum potential information and the dip is also itself with zero entropy and zero potential information - as both states are functionally the same." And: "what I am saying is the first distinction is likely either end of the same identical state of zero and maximum information. Its very existence is a duality."
+> 
+> The either/or was the assistant's; his answer was "both". Earlier that day he had said, of a black hole that punctures through, that a new universe "HAS to be spawned for the same reasons ours HAD to". See [[Potentiad Lattice And Front]] and `research/2026-11-29 Statements Walk.md`.
 
 ## Implications
 

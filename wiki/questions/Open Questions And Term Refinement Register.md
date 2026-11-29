@@ -10,7 +10,7 @@ domain:
   - natural philosophy
 claim_confidence: mixed
 created: 2026-06-24
-updated: 2026-11-10
+updated: 2026-11-29
 ---
 
 # Open Questions And Term Refinement Register
@@ -365,6 +365,19 @@ Added 2026-11-10:
 - Does "the possibility for a thing - for anything in fact" mean anything consistent, or anything at all?
 - Is the realized structure a lattice or an irregular glass? Raised by [[Realization Ontology Working Summary v2]].
 - Missing page: Eric referred to "my positions and theories on the origin of language itself being a constraint event". No page states this theory; it should be written from his words.
+
+### Terms recorded 2026-11-29
+
+Eric's usage, from `research/2026-11-29 Statements Walk.md`. These are his words; none is an AI's coinage.
+
+- **Potentiad.** His own word for the stateless prestate: "which is why I created the potentiad - otherwise I was dealing with 3 types of vacuum." Maximum and minimum entropy and information are shared in it, and it is not in time.
+- **True vacuum.** "True Vacuum is the lattice".
+- **False vacuum.** "the false vacuum is the lattice sampled." Empty space is the false vacuum, at low sampling pressure. The Google Doc of November 2026 uses "true vacuum" for empty space; that is not his usage.
+- **Lattice.** "what does exist in time is the difference between these states - and that is the lattice". Not a rigid crystal: "its foamy and fractal."
+- **Front.** "what exists in between the two states is the front." Also "the limit of sampling".
+- **Sampling pressure.** Low in empty space, rising "as matter grows dense"; the same pressure at the two fronts. See [[Gravity Is Sampling Pressure]].
+- **Hypergraph.** His correction of his own "hypergrid".
+- **Hyperbolic.** The Google Doc's word. Undecided: "I am not sure which applies better" (against "fractal").
 
 ## General Philosophy Register
 

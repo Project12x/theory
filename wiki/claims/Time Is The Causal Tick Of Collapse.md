@@ -6,7 +6,7 @@ domain:
   - consciousness
 claim_confidence: core
 created: 2026-04-23
-updated: 2026-04-23
+updated: 2026-11-29
 ---
 
 # Time Is The Causal Tick Of Collapse
@@ -26,6 +26,11 @@ This fits the broader claim that `c` is the primitive causal constant of the eme
 More deeply, this assumes that causality itself emerges from pure causal possibility once collapse begins establishing relation. Time is therefore not prior to the causal chain. It is what the chain looks like as ordered continuation. See [[Causality Emerges From Pure Causal Possibility]].
 
 That also means there is no temporal before in the ordinary sense. The first relation and the first moment are the same thing. See [[There Was No Temporal Before The First Relation]].
+
+> [!note] The arrow, the exhaust, and the fourth dimension (2026-11-29)
+> Eric, 2026-11-28: "the arrow of time is the tick of c across a planck length of relation"; "the direction is away from nothingness. moving backward in time is the collapse of a star into unrelation"; "time is the exhaust"; and, less sure, "entropy is the exhaust, time is the count of it - i think, but I am unsure."
+> 
+> Tension for him to settle, not resolved here: this page says time is "not a dimension in the same sense as the three classical spatial dimensions". On 2026-11-28, asked whether the fourth dimension of his "4 dimensional spheroid" is time, he said: "yes, the fourth dimension is time". See [[The Tick Is Local And Locked]] and `research/2026-11-29 Statements Walk.md`.
 
 ## Implications
 

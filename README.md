@@ -18,6 +18,8 @@ This repository is meant to hold more than finished essays. It is a map of a wor
 - [The Unbroken Line](unbroken_line_thesis_v15.md) - the large philosophical spine connecting symbols, magic, technology, institutions, consciousness, collapse, and cosmology.
 - [CHPE](chpe_thesis_v_1.md) - a discrete adjacency-rewriting formalization of the cosmological/physics layer.
 - [Cosmological Signal Processing](Cosmological%20Signal%20Processing%20in%20the%20Crystallized%20Probability%20Hypergraph.txt) - the newest compressed paper framing the universe as an emergent ADC hypergraph.
+- *Natural Philosophy: Relational Wavefields, Consonance, and Cosmology* - a Google Doc written up with Gemini from November 2026. The most current statement of the physics. Its mathematics is AI-supplied and it carries no provenance labels; it is not held in this repo.
+- [Natural Philosophy In Eric's Words](raw/sources/Natural%20Philosophy%20In%20Erics%20Words%20(2026-11-29).md) - Eric's own statements, compiled in prose without equations on 2026-11-29. Read this to know what is his.
 
 ## Repository Goals
 

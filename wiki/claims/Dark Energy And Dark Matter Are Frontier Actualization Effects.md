@@ -5,7 +5,7 @@ domain:
   - collapse cosmology
 claim_confidence: core
 created: 2026-04-23
-updated: 2026-04-23
+updated: 2026-11-29
 ---
 
 # Dark Energy And Dark Matter Are Frontier Actualization Effects
@@ -26,6 +26,11 @@ So the two phenomena are not separate mysteries. They are two observational face
 - dark matter is the projected structural/gravitational face of higher-dimensional frontier relation measured in 3D
 
 Both arise because the rendered universe is not closed in itself. Its boundary continually establishes new relation, and that process can project effects inward without being reducible to ordinary visible matter inside the already-actualized region.
+
+> [!note] Both accounts are his (2026-11-29)
+> The Google Doc Eric wrote up with Gemini in November 2026 gives a newer account: dark energy is empty space itself under tension, and dark matter is sealed knots whose outward signals cancel, leaving only gravity. Asked which account is his: "they're both mine - but the google doc is newer. I think they both mostly align though in a strange way."
+> 
+> How they fit, in his words: "a sealed knot that only gravity can feel, in my framework - IS a higher dimensional relation structure being measured in three dimensions." And: "yes, empty space under tension is the frontier actualizing". He also said "the lattice is dark energy and dark matter". An assistant had assumed the sealed-knot account was Gemini's; it is his. See `research/2026-11-29 Statements Walk.md`.
 
 ## Implications
 

@@ -5,7 +5,7 @@ domain:
   - collapse cosmology
 claim_confidence: core
 created: 2026-04-23
-updated: 2026-07-01
+updated: 2026-11-29
 ---
 
 # Black Holes Are Over-Constrained Potential States
@@ -62,6 +62,11 @@ The black-hole structure is functionally identical to the structure of our unive
 Our universe and a black hole are therefore not merely similar by analogy. They are the same kind of structure in different orientations or scales of the collapse process.
 
 More precisely: the black hole itself does not exist in our universe. Only the event horizon does. The horizon is the in-universe interface; the black hole is the other-side structure of that boundary.
+
+> [!note] The reverse front, and what forever means (2026-11-29)
+> Eric, 2026-11-28: "matter doesnt stop short or reach a point or stall - in continues forever unable to cross the horizon to unbecoming"; "the front at the black hole horizon is running in reverse of the cosmic front"; "there is backward in time action in my system, but that is the collapse of a black hole"; "backward means the reverse direction of the front".
+> 
+> On 2026-11-29: "'forever' means 'for as long as the hole lasts', if black holes can truly evaporate - which it seems they can." He then questioned whether they would: see [[Black Holes Grow In Proportion To The Universe]]. Whether facet 4 (a rupture) actually completes is his open fork: [[Does A Black Hole Puncture Through]]. See `research/2026-11-29 Statements Walk.md`.
 
 ## Implications
 

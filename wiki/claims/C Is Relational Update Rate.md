@@ -5,7 +5,7 @@ domain:
   - collapse cosmology
 claim_confidence: core
 created: 2026-04-23
-updated: 2026-10-02
+updated: 2026-11-29
 ---
 
 # C Is The Potential-To-Energy Update Rate
@@ -64,6 +64,11 @@ The Planck length and `c` are tied to the primordial crystal lattice: the maxima
 A heat engine illustrates this. It cannot work if the environment is the same temperature as the engine. There may be energy, but without difference there is no usable work. Usable energy requires relation/gradient.
 
 Electric current gives the same pattern: for electrons to travel as current, there must be a difference across nodes.
+
+> [!note] The clock, and the front as the limit of sampling (2026-11-29)
+> Eric, 2026-11-28: "the external clock is c across a planck length, its the rate of relation"; "the vacuum ceases to exist the moment reality starts - it just can only be transformed into relation at c"; the front "can only be crossed at c across the planck length." On 2026-11-29: "the front represents the limit of sampling - as does a black hole".
+> 
+> On the tick, completing the 2026-07-01 note above: "i have a feeling that spontaneous synchronization would prevent the tickrate from being truly local - it could maybe go out of phase momentarily." See [[The Tick Is Local And Locked]] and `research/2026-11-29 Statements Walk.md`.
 
 ## Implications
 
