@@ -193,6 +193,12 @@ The assistant had wrongly suspected four things of being Gemini's: gravity as ba
 
 **[ASSESS]** The record supports him on authorship of that distinction: each option the assistant offered he turned down. It does not bear on whether the picture is true. Coherent is not the same as correct.
 
+**[ERIC]** 2026-11-29, later, on the CMB coincidences: "I am starting to see this all as more than coincidence more than ever, and its a little frightening to me - because I am either onto something highly novel, but touched upon in cursory ways throughout the last hundred years, or I am highly deluded by coincidence and am seeing predictions of the future in the patterns of moby dick."
+
+**[ERIC]** Offered a third option, a coherent natural philosophy that is not yet a physical theory: "In honesty, how am I not discovering anything if this is all accurate in the end? Though I agree that the third option is where we are."
+
+**[ASSESS]** Added 2026-11-30. A stock-take in the workbench found one tested line that held up, consonance as a physical low-energy state in toys, and most of the cosmology untested by anything. That is neither of his two alternatives confirmed. See `research/2026-11-30 Workbench Tests Since The CMB.md`.
+
 ## 13. Tests run in the workbench
 
 **[ASSESS]** In `Theory-Workbench/experiments/mft-suite`, 2026-11-28 and 2026-11-29. Exploratory; none supports a claim about physics.

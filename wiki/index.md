@@ -131,6 +131,11 @@ This is the compiled Obsidian interface for the philosophy repo.
 | [[Black Holes Grow In Proportion To The Universe]] | Speculative core claim that a black hole grows in step with the universe whatever matter is present; evidence split. | claim |
 | [[Antiparticles Are Reversed-Phase Chords]] | Core: an antiparticle is its partner's chord with the phase running the other way round; with a likely, assistant-suggested answer on matter over antimatter. | claim |
 | [[The CMB Peaks Are The Imprint Of The First Impulse]] | Core: consonance is built in from the first impulse; the CMB peaks record that shared start; settling acts on matter. Not evidence on its own. | claim |
+| [[Bandwidth Pressure Comes From Sampled Values Taking Up Width]] | Likely: a value in use adds no new position, so options run out; he is inclined to think a sample takes up a Planck width. | claim |
+| [[A Relations Value Measures Its Consonance]] | Core: a relation's value between 0 and 1 is the roughness of its frequency ratio; consonance pulls it toward 0. | claim |
+| [[Relations Are Made At Two Levels]] | Core: the front makes new lattice; the existing lattice is sampled, making relations and no new space. | claim |
+| [[The Crowding Limit Is A Black Hole]] | Core: crowding slows the clock in ordinary space, and its limit is a black hole. | claim |
+| [[Entanglement Is Being Born Together]] | Core: an entanglement forms when things are born together; knots stay connected as space expands. | claim |
 
 ## Questions
 
@@ -150,6 +155,11 @@ This is the compiled Obsidian interface for the philosophy repo.
 | [[Open Questions And Term Refinement Register]] | Durable register of open questions and terms needing refinement across natural philosophy and general philosophy. | question |
 | [[Does A Black Hole Puncture Through]] | Eric's open fork: a true hole to the potentiad, which must then spawn a universe, or an endless approach leaving only near-nonspace. | question |
 | [[Is The CMB Tilt The Fractal Dimension Of The Lattice]] | Eric tends to think so; the tilt gives the ripples a roughness of about 0.018, but no rule yet links lattice to ripples. | question |
+| [[Is Space Made At A Distant Front]] | Undecided: his inclination is the front, but he does not know whether it is distant. | question |
+| [[Is A Shared Value One Relation Or Several]] | Undecided: one relation holding several places, or relations between pairs. | question |
+| [[Are Relations In Empty Space Given Up As Space Expands]] | Undecided: knots stay connected; whether empty-space relations are given up, he is not sure. | question |
+| [[Does The Theory Need Harmonicity]] | He fears it may; anything that repeats exactly is harmonic, which may or may not cover it. | question |
+| [[Is There True Chance]] | Undecided: earlier yes, in which way a thing locks; later his inclination is no. | question |
 
 ## Examples
 

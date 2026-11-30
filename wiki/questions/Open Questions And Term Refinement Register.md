@@ -366,6 +366,17 @@ Added 2026-11-10:
 - Is the realized structure a lattice or an irregular glass? Raised by [[Realization Ontology Working Summary v2]].
 - Missing page: Eric referred to "my positions and theories on the origin of language itself being a constraint event". No page states this theory; it should be written from his words.
 
+### Open questions recorded 2026-11-30
+
+Undecided by Eric's own account, from `research/2026-11-30 Statements On Sampling, Levels And The Limit.md`.
+
+- [[Is Space Made At A Distant Front]]: "i still dont know if space is made at a distant front or not".
+- [[Is A Shared Value One Relation Or Several]]: "i'm not sure."
+- [[Are Relations In Empty Space Given Up As Space Expands]]: "Not sure".
+- [[Does The Theory Need Harmonicity]]: "i fear that my theory may need harmonicity".
+- [[Is There True Chance]]: "I do not think there is true chance, thats my inclination."
+- The name of the lattice's "1" state. On the lattice, 0 and 1 are "the difference between the energy minima state, and a state of which I cannot decide yet".
+
 ### Terms recorded 2026-11-29
 
 Eric's usage, from `research/2026-11-29 Statements Walk.md`. These are his words; none is an AI's coinage.
