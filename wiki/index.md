@@ -130,6 +130,7 @@ This is the compiled Obsidian interface for the philosophy repo.
 | [[The Tick Is Local And Locked]] | Core: ticks arise locally and lock together, giving one shared rate without a shared "now". | claim |
 | [[Black Holes Grow In Proportion To The Universe]] | Speculative core claim that a black hole grows in step with the universe whatever matter is present; evidence split. | claim |
 | [[Antiparticles Are Reversed-Phase Chords]] | Core: an antiparticle is its partner's chord with the phase running the other way round; with a likely, assistant-suggested answer on matter over antimatter. | claim |
+| [[The CMB Peaks Are The Imprint Of The First Impulse]] | Core: consonance is built in from the first impulse; the CMB peaks record that shared start; settling acts on matter. Not evidence on its own. | claim |
 
 ## Questions
 
@@ -148,6 +149,7 @@ This is the compiled Obsidian interface for the philosophy repo.
 | [[How Should The Repo Eventually Split]] | Future separation of philosophy, AI/civilization, and physics formalization branches. | question |
 | [[Open Questions And Term Refinement Register]] | Durable register of open questions and terms needing refinement across natural philosophy and general philosophy. | question |
 | [[Does A Black Hole Puncture Through]] | Eric's open fork: a true hole to the potentiad, which must then spawn a universe, or an endless approach leaving only near-nonspace. | question |
+| [[Is The CMB Tilt The Fractal Dimension Of The Lattice]] | Eric tends to think so; the tilt gives the ripples a roughness of about 0.018, but no rule yet links lattice to ripples. | question |
 
 ## Examples
 

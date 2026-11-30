@@ -204,3 +204,41 @@ The assistant had wrongly suspected four things of being Gemini's: gravity as ba
 ## 14. Proposed and pending
 
 Changes to the Google Doc that follow from this record are drafted in the workbench (`docs/proposals/2026-11-29-vault-and-google-doc-changes.md`, Part A) and await Eric's approval.
+
+## 15. The CMB's acoustic peaks
+
+Later the same day, after the tone-lattice experiment (Exp 5 in the workbench).
+
+**[ERIC]**, in order:
+
+> i think that the pattern in the CMB is not coincidence
+
+> i meant the peaks
+
+> they settle into a harmonic series like the nodes in my solver experiments
+
+Asked which solver experiments: "my earlier solver".
+
+> so the lock is what froze rather than the freezing causing the lock
+
+> in my framework, consonance is built in from the first moment of impulse
+
+> i also think there is a settling effect
+
+Asked whether the settling acts on what matter is made of or on the large ripples as well: "On matter".
+
+> i have a feeling that the CMB harmonic series will be indicative of the early universe conditions, and if its all from an initial impulse - the lattice and geometric conditions
+
+> i also tend to think the tilt is the fractal dimension of the lattice
+
+See [[The CMB Peaks Are The Imprint Of The First Impulse]] and [[Is The CMB Tilt The Fractal Dimension Of The Lattice]].
+
+**[ASSESS]** The peaks are a true harmonic series, but in standard physics they come from ordinary sound caught at one moment, with every wave started in step. The ripples were about one part in 100,000 and too weak to reshape one another, so nothing settled among them. The peaks are therefore not evidence for consonance. They are compatible with his picture once the settling is placed on matter, as he placed it.
+
+**[SYNTH]** Unadopted. A single impulse contains every wavelength, all in step, which is the shared start the peaks need. The random layout of the ripples could come, without true chance, from the sum of very many independent contributions of a foamy front. The measured tilt (0.965 +/- 0.004, Planck 2018) corresponds to a roughness of about 0.018: a fractal dimension of about 2.98 for the sky map (Mollerach et al. 1999) or about 3.98 for the ripples in space. That is the ripples' dimension; no rule yet connects it to the lattice's.
+
+**[ASSESS]** Owed by a replacement for inflation: the size of the ripples, the tilt, the randomness, and a lattice that behaves as dark matter does at the third peak. The assistant first said nobody had tied a fractal dimension to the tilt; a 1999 paper had, for the ripples. The physics here was checked against abstracts and one paper's equations, not read through. Sources are listed in the workbench, `references/INDEX.md`.
+
+**[ERIC]** the same evening, on how this feels: "I am either onto something highly novel, but touched upon in cursory ways throughout the last hundred years, or I am highly deluded by coincidence and am seeing predictions of the future in the patterns of moby dick."
+
+**[ASSESS]** The record of that day includes a miss (the peaks are not evidence) and a fit that is not yet a test (the tilt). Neither discovery nor delusion is established.
