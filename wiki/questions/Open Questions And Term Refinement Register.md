@@ -10,7 +10,7 @@ domain:
   - natural philosophy
 claim_confidence: mixed
 created: 2026-06-24
-updated: 2026-11-29
+updated: 2026-12-01
 ---
 
 # Open Questions And Term Refinement Register
@@ -353,7 +353,7 @@ Sharpened 2026-07-01:
 
 - Historical onset question, superseded 2026-10-02: why is unconstraint non-persistent? Eric now explicitly allows the undifferentiated condition, so do not require him to defend that earlier AI premise. The current questions are what makes first relation possible or actual, why the fluid cannot resist the resulting phase shift, and what selects its structure.
 - Emergent Lorentz invariance: can a *local* update rule make its own lattice rest-frame undetectable — produce reciprocal (symmetric) time dilation — rather than leaving a preferred frame? This is the single hardest and most testable natural-philosophy problem (T2), and the analog-gravity literature shows it generically requires fine-tuning to survive the ~1e-18 bounds. Test seed: H5 (M0 kernel) speed-invariance under graph-automorphism boosts.
-- Black-hole information: adopt holographic complementarity (interior encoded on the horizon from our side; full region from its own side) and retire "reabsorption," or keep reabsorption and accept the collision with the Page-curve result — which?
+- Black-hole information: adopt holographic complementarity (interior encoded on the horizon from our side; full region from its own side) and retire "reabsorption," or keep reabsorption and accept the collision with the Page-curve result — which? Narrowed 2026-12-01, not closed: Eric stated that black-hole contents (Hawking radiation) go back into the lattice, not the potentiad, and that no connection is ever undone. "Reabsorption into potential" should not be read, after that, as contents leaving the lattice. He was not asked to adopt complementarity. See [[Connections Cannot Be Undone]].
 - `h` naming: settle the minimum-length primitive (`λ`, with `c = λ/τ`) as distinct from both the Planck constant `ħ` and the derived Planck length `ℓ_P`; assign the action-quantum axis (`ħ`) its own place in the ADC picture.
 - Reading debt that would equip these: Volovik (analog gravity) for the `c` / emergent-Lorentz claim; the islands / Page-curve literature for the black-hole information claim.
 
@@ -376,6 +376,18 @@ Undecided by Eric's own account, from `research/2026-11-30 Statements On Samplin
 - [[Does The Theory Need Harmonicity]]: "i fear that my theory may need harmonicity".
 - [[Is There True Chance]]: "I do not think there is true chance, thats my inclination."
 - The name of the lattice's "1" state. On the lattice, 0 and 1 are "the difference between the energy minima state, and a state of which I cannot decide yet".
+
+### Authorial update 2026-12-01
+
+From `research/2026-12-01 Statements On Chance, Constraint And Time.md`. Earlier 2026-11-29 and 2026-11-30 wording is not deleted.
+
+- [[Is There True Chance]] is now partial: "Determinism is ordered chance"; he does not know what would cause chance and is not aware of good evidence for it; the distinction matters little. What orders it is constraint. See [[Determinism Is Ordered Chance]].
+- [[Does The Theory Need Harmonicity]] is now partial: constraint shows up as consonance and harmonicity; harmonicity and periodicity are one idea; only the unconstrained potentiad lacks both. See [[Constraint Shows Up As Consonance And Harmonicity]].
+- New claim: more harmonically related systems are less random by nature. Open challenge, not his claim: the risk of being true by definition, and whether systems *tend toward* harmonic relation. See [[More Harmonically Related Systems Are Less Random]] and [[Do Systems Tend Toward Harmonic Relation]].
+- New claim: coupled oscillators ultimately synchronize or harmonize; settled chaos is not chaos by nature. Open challenges: Kuramoto critical coupling, persistent chaotic attractors, dissipation and sufficient coupling, and falsifiability given that only the potentiad is unconstrained. See [[Coupled Oscillators Ultimately Synchronize Or Harmonize]] and [[Under What Conditions Do Oscillators Fail To Harmonize]].
+- New claim: "the direction of time is the count of growing connections over the Planck length at c"; connections cannot be undone "because there is nothing to get undone towards. The potentiad has no state"; black-hole contents return to the lattice, not the potentiad; the potentiad is approached but never re-reached. See [[Connections Cannot Be Undone]].
+- Open, because he was not asked: whether that count is a local tally (no global now) or a universal clock. See [[Is The Count Of Growing Connections Local Or A Universal Clock]]. This is not treated as changing [[The Tick Is Local And Locked]].
+- [[Does A Black Hole Puncture Through]] remains open. The 2026-12-01 statements lean toward an approach that never re-reaches the potentiad, from our side, but he was not asked to close the fork.
 
 ### Terms recorded 2026-11-29
 

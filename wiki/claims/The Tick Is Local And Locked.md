@@ -6,7 +6,7 @@ domain:
   - natural philosophy
 claim_confidence: core
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-01
 ---
 
 # The Tick Is Local And Locked
@@ -31,6 +31,8 @@ Spontaneous synchronization of coupled oscillators is established physics. It is
 - A shared rate without a shared "now" is the form relativity requires.
 - A locked rhythm carries no instant message. It does not supply the Google Doc's "whole mode resolved everywhere on one tick".
 - Momentary slips out of phase would be small, local events. What they correspond to physically is open.
+- On 2026-12-01 he stated that coupled oscillators ultimately synchronize or harmonize, and that settled chaos is not chaos by nature. See [[Coupled Oscillators Ultimately Synchronize Or Harmonize]]. That supports the locking already used here; the conditions under which "ultimately" would fail are an open challenge, not a change to this claim: [[Under What Conditions Do Oscillators Fail To Harmonize]].
+- The same day, "the direction of time is the count of growing connections over the Planck length at c." He was not asked whether that count is this local locked tally or a universal clock. Logged as open: [[Is The Count Of Growing Connections Local Or A Universal Clock]]. This page is not treated as revised by that unasked question.
 
 ## Evidence Or Support
 
@@ -47,4 +49,7 @@ This would need revision if a locked tick can be shown to define a detectable pr
 - [[Time Is The Causal Tick Of Collapse]]
 - [[Pattern Locking]]
 - [[Relational Update Rate]]
+- [[Coupled Oscillators Ultimately Synchronize Or Harmonize]]
+- [[Connections Cannot Be Undone]]
+- [[Is The Count Of Growing Connections Local Or A Universal Clock]]
 - [[Natural Philosophy In Erics Words]]

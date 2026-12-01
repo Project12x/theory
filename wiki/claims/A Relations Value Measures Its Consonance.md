@@ -6,7 +6,7 @@ domain:
   - natural philosophy
 claim_confidence: core
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # A Relations Value Measures Its Consonance
@@ -44,10 +44,12 @@ On two exactly equal choices:
 - The 0 and 1 of the lattice are not the 0 and 1 of the potentiad, which are one and the same (see [[Potentiad Lattice And Front]]). On the lattice they are the difference between the energy-minimum state and a state he has not yet decided how to name.
 - Consonance is not an added rule. It is what low energy looks like for a relation.
 - He has said he fears the theory may need harmonicity; see [[Does The Theory Need Harmonicity]].
+- Authorial update, 2026-12-01: constraint itself shows up as consonance and harmonicity, and harmonicity and periodicity are one idea; only the potentiad lacks both. See [[Constraint Shows Up As Consonance And Harmonicity]].
 
 ## Evidence Or Support
 
 - Eric's statements, 2026-11-29. Full record: `research/2026-11-30 Statements On Sampling, Levels And The Limit.md`, section 3.
+- Later confirmation of constraint as consonance and harmonicity: 2026-12-01, `research/2026-12-01 Statements On Chance, Constraint And Time.md`.
 - In workbench toys, treating dissonance as a physical cost makes musical scales freeze out even when the cost has no hearing in it (recorded in `research/2026-11-29 Statements Walk.md`, section 13). That supports consonance as a low-energy state in a toy. It does not test the claim about relations in a lattice.
 
 ## Revision Or Falsification Conditions
@@ -56,7 +58,11 @@ It would need revision if a physical system is found in which consonant relation
 
 ## Related Pages
 
+- [[Constraint Shows Up As Consonance And Harmonicity]]
 - [[Does The Theory Need Harmonicity]]
+- [[Determinism Is Ordered Chance]]
+- [[More Harmonically Related Systems Are Less Random]]
+- [[Coupled Oscillators Ultimately Synchronize Or Harmonize]]
 - [[Potentiad Lattice And Front]]
 - [[Primordial Crystal Lattice Is The Maximum Low-Energy State]]
 - [[Natural Philosophy In Erics Words]]

@@ -6,7 +6,7 @@ domain:
   - consciousness
 claim_confidence: core
 created: 2026-04-23
-updated: 2026-11-29
+updated: 2026-12-01
 ---
 
 # Time Is The Causal Tick Of Collapse
@@ -31,6 +31,11 @@ That also means there is no temporal before in the ordinary sense. The first rel
 > Eric, 2026-11-28: "the arrow of time is the tick of c across a planck length of relation"; "the direction is away from nothingness. moving backward in time is the collapse of a star into unrelation"; "time is the exhaust"; and, less sure, "entropy is the exhaust, time is the count of it - i think, but I am unsure."
 > 
 > Tension for him to settle, not resolved here: this page says time is "not a dimension in the same sense as the three classical spatial dimensions". On 2026-11-28, asked whether the fourth dimension of his "4 dimensional spheroid" is time, he said: "yes, the fourth dimension is time". See [[The Tick Is Local And Locked]] and `research/2026-11-29 Statements Walk.md`.
+
+> [!note] The count of growing connections (2026-12-01)
+> Eric: "the direction of time is the count of growing connections over the Planck length at c." Connections cannot be undone "because there is nothing to get undone towards. The potentiad has no state." See [[Connections Cannot Be Undone]]. This sharpens the 2026-11-28 arrow ("the tick of c across a planck length of relation"; "away from nothingness") by naming what is counted. It does not by itself settle the still-open tension about time as a dimension.
+>
+> He was not asked whether that count is a local tally (no global now) or a universal clock. That is logged as open in [[Is The Count Of Growing Connections Local Or A Universal Clock]] and is not treated as changing [[The Tick Is Local And Locked]]. Full record: `research/2026-12-01 Statements On Chance, Constraint And Time.md`.
 
 ## Implications
 
@@ -58,3 +63,7 @@ This claim would need revision if time must be treated as fully equivalent in ki
 - [[Consciousness Is A Gradient Of Symbolic Constraint]]
 - [[Causality Emerges From Pure Causal Possibility]]
 - [[There Was No Temporal Before The First Relation]]
+- [[Connections Cannot Be Undone]]
+- [[The Tick Is Local And Locked]]
+- [[Is The Count Of Growing Connections Local Or A Universal Clock]]
+- [[The Second Law Is The One-Way Character Of Collapse]]

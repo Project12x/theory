@@ -2,7 +2,7 @@
 type: index
 status: active
 created: 2026-04-23
-updated: 2026-11-10
+updated: 2026-12-01
 ---
 
 # Wiki Index
@@ -95,13 +95,13 @@ This is the compiled Obsidian interface for the philosophy repo.
 | [[Gods Are Functional Symbolic Entities]] | Core claim that gods are physically distributed symbolic entities with causal force, similar in structure to cultures. | claim |
 | [[Nucleation Events Trigger Symbolic Phase Shifts]] | Core claim that latent symbolic patterns can rapidly reorganize once a threshold-crossing seed event appears. | claim |
 | [[Physics Laws Are Emergent Descriptions]] | Physical laws describe stable relational patterns rather than prescribing them from outside. | claim |
-| [[Black Holes Are Over-Constrained Potential States]] | Speculative core claim that black holes are extreme constraint states functioning like pure potential. | claim |
+| [[Black Holes Are Over-Constrained Potential States]] | Speculative core claim that black holes are extreme constraint states; 2026-12-01: contents return to the lattice, not the potentiad. | claim |
 | [[Primordial Crystal Lattice Is The Maximum Low-Energy State]] | Speculative core claim that the lattice setting Planck length and `c` is the universe's maximum low-energy state. | claim |
 | [[Universe And Black Holes Share One Structure]] | Speculative core claim that black holes and our universe are functionally identical structures. | claim |
 | [[Cosmic Horizon And Black Hole Horizon Are The Same Boundary]] | Speculative core claim that cosmic and black-hole horizons are one boundary type viewed from different sides. | claim |
 | [[Only The Event Horizon Exists In Our Universe]] | Speculative core claim that the black hole itself is not inside our universe; only its horizon is. | claim |
 | [[Dark Energy And Dark Matter Are Frontier Actualization Effects]] | Speculative core claim that dark energy and dark matter are two observational faces of frontier actualization. | claim |
-| [[Time Is The Causal Tick Of Collapse]] | Core claim that time is the ordered causal update process, not a spatially similar dimension. | claim |
+| [[Time Is The Causal Tick Of Collapse]] | Core claim that time is the ordered causal update process; 2026-12-01: the count of growing connections over the Planck length at `c`. | claim |
 | [[Three Classical Dimensions Map Hypergraph Knot Positions]] | Core claim that ordinary 3D space maps the positions of stable knot-patterns on the hypergraph. | claim |
 | [[Entanglement Is Higher-Dimensional Connection Measured In 3D]] | Speculative core claim that entanglement reflects deeper-dimensional relation projected into a 3D universe. | claim |
 | [[Information Boundaries Define Universe Membership]] | Speculative core claim that what lies beyond a pure information boundary exists outside our universe but may exist in the metaverse. | claim |
@@ -112,7 +112,7 @@ This is the compiled Obsidian interface for the philosophy repo.
 | [[Causality Emerges From Pure Causal Possibility]] | Core claim that causality itself emerges from pure causal possibility as structure begins collapsing into relation. | claim |
 | [[There Was No Temporal Before The First Relation]] | Core claim that the first relation and the first moment are the same event, so pre-existence is not temporal. | claim |
 | [[C Is Relational Update Rate]] | `c` as actualization-front speed; quanta tentatively identified with indivisible actualizations producing a universal minimum length beyond three dimensions. | claim |
-| [[The Second Law Is The One-Way Character Of Collapse]] | Core claim that entropy increase is the irreversible accumulation of actualized relation and the spending of usable gradients. | claim |
+| [[The Second Law Is The One-Way Character Of Collapse]] | Core claim that entropy increase is the irreversible accumulation of actualized relation; 2026-12-01: connections cannot be undone. | claim |
 | [[Information Begins At First Relation]] | Core claim that actual information begins with first relation; even first actuality relates to the previous "nothing," excluding relationless existence. | claim |
 | [[Different Operations Are Subject To The Same Circumstances]] | Core claim that different operations share the fundamental capacity of relation and constraint to create complexity; conditions and scope remain open. | claim |
 | [[Collapse Constraint And Relation Are One Operation]] | Rejected historical formulation of cross-domain literal identity, superseded by Eric's shared-circumstances clarification. | claim |
@@ -127,7 +127,7 @@ This is the compiled Obsidian interface for the philosophy repo.
 | [[Truth Of A Claim Is Its Claimed Effect]] | Core claim that a claim's truth tracks only its claimed effect, not the operation's other effects; makes the real/fake criterion two-place and truth physical. | claim |
 | [[Potentiad Lattice And Front]] | Core: the potentiad shares maximum and minimum in one state outside time; the lattice is their difference, in time; the front is what lies between. | claim |
 | [[Gravity Is Sampling Pressure]] | Core: gravity is a bandwidth limit of the hypergraph sampling; matter uses up bandwidth where it is; the fronts are limits of sampling. | claim |
-| [[The Tick Is Local And Locked]] | Core: ticks arise locally and lock together, giving one shared rate without a shared "now". | claim |
+| [[The Tick Is Local And Locked]] | Core: ticks arise locally and lock together, giving one shared rate without a shared "now". Count-versus-clock question left open 2026-12-01. | claim |
 | [[Black Holes Grow In Proportion To The Universe]] | Speculative core claim that a black hole grows in step with the universe whatever matter is present; evidence split. | claim |
 | [[Antiparticles Are Reversed-Phase Chords]] | Core: an antiparticle is its partner's chord with the phase running the other way round; with a likely, assistant-suggested answer on matter over antimatter. | claim |
 | [[The CMB Peaks Are The Imprint Of The First Impulse]] | Core: consonance is built in from the first impulse; the CMB peaks record that shared start; settling acts on matter. Not evidence on its own. | claim |
@@ -136,6 +136,11 @@ This is the compiled Obsidian interface for the philosophy repo.
 | [[Relations Are Made At Two Levels]] | Core: the front makes new lattice; the existing lattice is sampled, making relations and no new space. | claim |
 | [[The Crowding Limit Is A Black Hole]] | Core: crowding slows the clock in ordinary space, and its limit is a black hole. | claim |
 | [[Entanglement Is Being Born Together]] | Core: an entanglement forms when things are born together; knots stay connected as space expands. | claim |
+| [[Determinism Is Ordered Chance]] | Core: determinism is ordered chance; the distinction matters little; what orders it is constraint. | claim |
+| [[Constraint Shows Up As Consonance And Harmonicity]] | Core: every actual state is constrained; constraint shows up as consonance and harmonicity; only the potentiad lacks both. | claim |
+| [[More Harmonically Related Systems Are Less Random]] | Core: more harmonically related systems are less random by nature. Tendency toward harmonic relation is a separate open question. | claim |
+| [[Coupled Oscillators Ultimately Synchronize Or Harmonize]] | Core: coupled oscillators ultimately synchronize or harmonize; settled chaos is not chaos by nature. | claim |
+| [[Connections Cannot Be Undone]] | Core: time is the count of growing connections at `c` over the Planck length; contents of a black hole return to the lattice, never to the potentiad. | claim |
 
 ## Questions
 
@@ -153,13 +158,16 @@ This is the compiled Obsidian interface for the philosophy repo.
 | [[AI-Injected Claim Review Queue]] | Claims or phrasings that may have been introduced or overstated by AI organization and need Eric confirmation. | question |
 | [[How Should The Repo Eventually Split]] | Future separation of philosophy, AI/civilization, and physics formalization branches. | question |
 | [[Open Questions And Term Refinement Register]] | Durable register of open questions and terms needing refinement across natural philosophy and general philosophy. | question |
-| [[Does A Black Hole Puncture Through]] | Eric's open fork: a true hole to the potentiad, which must then spawn a universe, or an endless approach leaving only near-nonspace. | question |
+| [[Does A Black Hole Puncture Through]] | Open fork: a true hole, or an endless approach. 2026-12-01 leans toward never re-reaching the potentiad, not closed. | question |
 | [[Is The CMB Tilt The Fractal Dimension Of The Lattice]] | Eric tends to think so; the tilt gives the ripples a roughness of about 0.018, but no rule yet links lattice to ripples. | question |
 | [[Is Space Made At A Distant Front]] | Undecided: his inclination is the front, but he does not know whether it is distant. | question |
 | [[Is A Shared Value One Relation Or Several]] | Undecided: one relation holding several places, or relations between pairs. | question |
 | [[Are Relations In Empty Space Given Up As Space Expands]] | Undecided: knots stay connected; whether empty-space relations are given up, he is not sure. | question |
-| [[Does The Theory Need Harmonicity]] | He fears it may; anything that repeats exactly is harmonic, which may or may not cover it. | question |
-| [[Is There True Chance]] | Undecided: earlier yes, in which way a thing locks; later his inclination is no. | question |
+| [[Does The Theory Need Harmonicity]] | Partial: constraint now shows up as consonance and harmonicity; the root mechanism is still open. | question |
+| [[Is There True Chance]] | Partial: earlier yes then no; 2026-12-01, determinism is ordered chance, so the distinction matters little. | question |
+| [[Do Systems Tend Toward Harmonic Relation]] | Open challenge, not his claim: the bolder reading that systems tend toward harmonic relation. | question |
+| [[Under What Conditions Do Oscillators Fail To Harmonize]] | Open challenges to "ultimately synchronize": critical coupling, persistent attractors, dissipation, falsifiability. | question |
+| [[Is The Count Of Growing Connections Local Or A Universal Clock]] | Open: he was not asked whether the 2026-12-01 count is a local tally or a universal clock. | question |
 
 ## Examples
 

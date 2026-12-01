@@ -5,7 +5,7 @@ domain:
   - collapse cosmology
 claim_confidence: core
 created: 2026-04-23
-updated: 2026-04-23
+updated: 2026-12-01
 ---
 
 # The Second Law Is The One-Way Character Of Collapse
@@ -24,6 +24,9 @@ Each collapse event narrows what remains possible inside the rendered system. At
 - less free gradient remains available for work
 
 This is why heat engines fail at equilibrium and why current requires difference across nodes. The system has not become meaningless chaos. It has become too settled to yield further causal leverage without new relation entering the system.
+
+> [!note] Connections cannot be undone (2026-12-01)
+> Eric: connections cannot be undone "because there is nothing to get undone towards. The potentiad has no state." Black-hole contents (Hawking radiation) go back into the lattice, not the potentiad, so no connection is ever undone. See [[Connections Cannot Be Undone]]. This gives the one-way character a reason in the ontology and should be read with [[Time Is The Causal Tick Of Collapse]].
 
 ## Implications
 
@@ -50,3 +53,4 @@ This claim would need revision if entropy increase cannot be coherently interpre
 - [[Work Requires Difference Across Nodes]]
 - [[Time Is The Causal Tick Of Collapse]]
 - [[No Truly Stable State Exists While The Horizon Expands]]
+- [[Connections Cannot Be Undone]]

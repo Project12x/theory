@@ -5,7 +5,7 @@ domain:
   - collapse cosmology
 claim_confidence: core
 created: 2026-04-23
-updated: 2026-11-29
+updated: 2026-12-01
 ---
 
 # Black Holes Are Over-Constrained Potential States
@@ -68,6 +68,11 @@ More precisely: the black hole itself does not exist in our universe. Only the e
 > 
 > On 2026-11-29: "'forever' means 'for as long as the hole lasts', if black holes can truly evaporate - which it seems they can." He then questioned whether they would: see [[Black Holes Grow In Proportion To The Universe]]. Whether facet 4 (a rupture) actually completes is his open fork: [[Does A Black Hole Puncture Through]]. See `research/2026-11-29 Statements Walk.md`.
 
+> [!note] Contents return to the lattice (2026-12-01)
+> Eric stated that where things lean toward unconstraint through maximum constraint, you get a black hole; that black-hole contents (Hawking radiation) go back into the lattice, not the potentiad; that no connection is ever undone; and that the potentiad is approached but never re-reached. See [[Connections Cannot Be Undone]].
+>
+> This is a later statement about facet 2, not a deletion of the earlier wording. After it, "functionally returns to pure potential" should not be read as contents leaving the lattice for the potentiad. The 2026-07-01 tension (reabsorption as information loss versus unitary recovery) is therefore narrowed: he now says contents stay in the lattice. Convergence, not his wording: this agrees in direction with the mainstream view that black-hole information is preserved. He was not asked today to adopt complementarity, or to close [[Does A Black Hole Puncture Through]]. Full record: `research/2026-12-01 Statements On Chance, Constraint And Time.md`.
+
 ## Implications
 
 - Black holes may be the cosmological version of over-compression past a resolution limit.
@@ -101,3 +106,6 @@ This claim would need revision if black holes are shown to preserve ordinary str
 - [[Universe And Black Holes Share One Structure]]
 - [[Only The Event Horizon Exists In Our Universe]]
 - [[Cosmic Horizon And Black Hole Horizon Are The Same Boundary]]
+- [[Connections Cannot Be Undone]]
+- [[Does A Black Hole Puncture Through]]
+- [[The Second Law Is The One-Way Character Of Collapse]]

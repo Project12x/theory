@@ -5,7 +5,7 @@ domain:
   - collapse cosmology
 claim_confidence: core
 created: 2026-04-23
-updated: 2026-11-29
+updated: 2026-12-01
 ---
 
 # C Is The Potential-To-Energy Update Rate
@@ -22,6 +22,9 @@ updated: 2026-11-29
 
 > [!note] Update is local (2026-07-01)
 > Eric clarified the update is local — there is no global synchronized "now." This makes the claim compatible with the relativity of simultaneity (it explains it, rather than conflicting). The open bar is now narrower and testable: a local rule on a fixed lattice still has a detectable preferred frame (the lattice rest frame), so the claim owes *emergent Lorentz invariance* — reciprocal, symmetric time dilation. The source text §XVII.f ("moving relative to the collapse process") is the wrong global-frame phrasing and should be revised. See `research/2026-07-01 Natural Philosophy Clarifications.md` and the `c` entry in [[Open Questions And Term Refinement Register]]; candidate mechanism is confluence (CHPE O6/P7), test is H5.
+
+> [!note] The count of growing connections (2026-12-01)
+> Eric: "the direction of time is the count of growing connections over the Planck length at c." See [[Connections Cannot Be Undone]] and [[Time Is The Causal Tick Of Collapse]]. This uses the same `c` across a Planck length already identified as the rate of relation. He was not asked whether the count is local or a universal clock: [[Is The Count Of Growing Connections Local Or A Universal Clock]].
 
 ## Reasoning
 
@@ -105,3 +108,5 @@ This claim needs revision if it cannot reproduce special relativity, if it canno
 - [[Work Requires Difference Across Nodes]]
 - [[Primordial Crystal Lattice Is The Maximum Low-Energy State]]
 - [[Causality Emerges From Pure Causal Possibility]]
+- [[Connections Cannot Be Undone]]
+- [[Is The Count Of Growing Connections Local Or A Universal Clock]]

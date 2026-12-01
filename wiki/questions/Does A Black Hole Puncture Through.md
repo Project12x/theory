@@ -5,7 +5,7 @@ domain:
   - collapse cosmology
   - natural philosophy
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-01
 ---
 
 # Does A Black Hole Puncture Through
@@ -34,6 +34,11 @@ AI analysis, not Eric's:
 - From outside the two are indistinguishable. Nothing crosses either way.
 - "A new universe HAS to be spawned for the same reasons ours HAD to" bears on [[Must The First Relation Occur]].
 - [[Black Holes Grow In Proportion To The Universe]] is his later statement about what a black hole does while it lasts; it does not settle this question.
+
+> [!note] Authorial update (2026-12-01)
+> Eric stated that black-hole contents (Hawking radiation) go back into the lattice, not the potentiad; that no connection is ever undone, "because there is nothing to get undone towards. The potentiad has no state"; and that the potentiad is approached but never re-reached. See [[Connections Cannot Be Undone]].
+>
+> This leans toward the second fork (an approach that never reaches true nonspace) on the question of whether the potentiad is re-reached from our side. It is not treated as a silent closing of the fork. He was not asked today to choose between a true hole that spawns a universe and an endless approach, and the 2026-11-29 statements above still stand. Full record: `research/2026-12-01 Statements On Chance, Constraint And Time.md`.
 
 ## Relevant Pages
 
