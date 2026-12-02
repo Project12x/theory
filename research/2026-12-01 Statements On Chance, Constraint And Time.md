@@ -9,7 +9,7 @@ updated: 2026-12-01
 
 # Research Notes 2026-12-01: Statements On Chance, Constraint And Time
 
-Durable record of what Eric stated or confirmed on 2026-12-01 in a discussion of the December update. He asked that the discussion be recorded in this vault ("do the update for me").
+Durable record of what Eric stated or confirmed on 2026-12-01 in a discussion of the December update. He asked that the discussion be recorded in this vault ("do the update for me"). A second batch from later the same day, on the Planck width and irregular sampling, is in sections 6 to 8.
 
 This is not a verbatim transcript of the whole session. **Quoted phrases are his words as recorded.** Unquoted **[ERIC]** statements are the session's wording of positions he stated or confirmed. Where he confirmed a definition after an assistant offered wording, that is marked.
 
@@ -104,3 +104,67 @@ This bears on [[Does A Black Hole Puncture Through]] and on the older "reabsorpt
 - No change was made to `raw/sources/` or to the source theses.
 - No formalization, equation, or physics-style derivation was attributed to him.
 - Convergences and open challenges in this note are not claims of his.
+
+---
+
+## 6. The Planck width and sampling space
+
+**[ERIC]** The Planck width is the sampling limit.
+
+Asked whether a set of premises uses a width before space exists, he said:
+
+> it doesnt use a width before space exists - width is established with the first relation.
+
+**[ERIC]** The width is
+
+> the same, fixed, consonant
+
+for every relation.
+
+**[ERIC]**
+
+> its not a fixed grid - its a sampling space.
+
+This sharpens, and does not delete, the 2026-11-29 inclination that a sample "takes up a width - the planck length," and the 2026-11-28 assumption that "the planck length i will assume is the lowest energy geometric consonance in 4 dimensions." See [[The Planck Width Is The Sampling Limit]], [[It Is A Sampling Space Not A Fixed Grid]], [[Bandwidth Pressure Comes From Sampled Values Taking Up Width]] and [[Primordial Crystal Lattice Is The Maximum Low-Energy State]] (already "not a rigid crystal - its foamy and fractal").
+
+---
+
+## 7. Irregular sampling
+
+**[ERIC]** Sampling is irregular:
+
+> if it was periodic, you'd end up with a zero sum universe.
+
+This links to earlier statements of the same day, not recorded in the first batch of this note, on amplitude. An assistant asked whether a knot could slip if both waves went to zero in the same place. Eric, 2026-12-01:
+
+> so could consonance and harmonic locking keep both waves from going to zero in the same place, or would my model need something else to keep the twist from slipping? my inclination is that amplitude can never be zero, as that represents no shannon information
+
+Asked whether he meant that every place carries some wave activity even where a particular harmonic disappears:
+
+> yes, i mean the field as a whole. a particular harmonic can go to zero, but i dont think all wave activity at a given place can go to zero at once. zero at once represents the potentiad - the potentiad is what gives the true zero from which 1 is created. the potentiad represents both max and zero entropy.
+
+So the "zero sum universe" of a periodic sampling is read, in this note, as a universe whose total amplitude could cancel, which he has said the field as a whole cannot do. That reading of the link is the recorder's, not a wording he was asked to confirm. See [[Sampling Is Irregular]].
+
+---
+
+## 8. Convergences and open questions from the second batch (not his claims)
+
+**[CONVERGENCE]** Neighbours noted in the discussion, not adopted by him:
+
+- Causal set theory (Sorkin; Bombelli, Lee, Meyer and Sorkin, 1987). A random Poisson sprinkling of events preserves Lorentz invariance in the statistical sense; a regular lattice would pick out a frame. This is offered as a neighbour to "its not a fixed grid" and to irregular sampling, not as a claim that his sampling space is a causal set.
+- Minimum-length approaches in quantum gravity, which also take a smallest length as a sampling or resolution limit rather than as the spacing of a rigid grid.
+- One fixed width for every relation as a way the constants would come out the same. This is consistent with his earlier Cosmological Signal Processing statement that every child universe "nucleates from a sterile, unconstrained baseline, violently optimizing toward the exact same universal $c$ and $h$ limits as its parent." The consistency is noted; he was not asked today to derive the constants from the width.
+
+**[QUESTION]**, an interpretation he did not explicitly confirm: irregular but constrained sampling as "ordered chance" at the base, with periodicity and harmonicity emerging above it. This would sit the 2026-12-01 chance claim ([[Determinism Is Ordered Chance]]) under the sampling statements, rather than only at the level of already-formed oscillators. It is logged as a reading, not as his position. See [[Determinism Is Ordered Chance]] and [[Sampling Is Irregular]].
+
+**[QUESTION]** Planck-scale dispersion bounds constrain naive minimum-length models: if a smallest length makes a high-energy photon travel at a slightly different speed, a gamma-ray burst would show an energy-dependent lag. LHAASO's observations of GRB 221009A set 95% confidence lower limits of $E_{\mathrm{QG},1} \gtrsim 10$ times the Planck energy for a linear effect, and $E_{\mathrm{QG},2} \gtrsim 6.9 \times 10^{11}$ GeV for a quadratic one (Cao et al., *Phys. Rev. Lett.* 133, 071501, 2024; [arXiv:2402.06009](https://arxiv.org/abs/2402.06009)). How does a sampling space with a Planck width avoid that lag? See [[How Does The Sampling Space Avoid Photon Dispersion]].
+
+**[QUESTION]** The old Lorentz / preferred-frame tension (T2 in [[Open Questions And Term Refinement Register]]: a local rule on a fixed lattice still has a detectable rest frame) is now leaning resolved via irregular sampling, by the causal-set neighbour above. It is not closed. He was not asked to adopt Poisson sprinkling, or to say the tension is resolved. See [[Does Irregular Sampling Resolve The Preferred Frame]] and [[C Is Relational Update Rate]].
+
+---
+
+## 9. What was not recorded as his, in this second batch
+
+- No change was made to `raw/sources/` or to the source theses.
+- No formalization, equation, or physics-style derivation was attributed to him.
+- Convergences, the ordered-chance-at-the-base reading, the dispersion question, and the "leaning resolved" status of the preferred-frame tension are not claims of his.

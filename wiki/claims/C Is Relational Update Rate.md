@@ -23,6 +23,10 @@ updated: 2026-12-01
 > [!note] Update is local (2026-07-01)
 > Eric clarified the update is local — there is no global synchronized "now." This makes the claim compatible with the relativity of simultaneity (it explains it, rather than conflicting). The open bar is now narrower and testable: a local rule on a fixed lattice still has a detectable preferred frame (the lattice rest frame), so the claim owes *emergent Lorentz invariance* — reciprocal, symmetric time dilation. The source text §XVII.f ("moving relative to the collapse process") is the wrong global-frame phrasing and should be revised. See `research/2026-07-01 Natural Philosophy Clarifications.md` and the `c` entry in [[Open Questions And Term Refinement Register]]; candidate mechanism is confluence (CHPE O6/P7), test is H5.
 
+
+> [!note] Sampling width and the preferred-frame tension (2026-12-01)
+> Eric stated that the Planck width is the sampling limit, that "width is established with the first relation," and that "its not a fixed grid - its a sampling space," with irregular sampling. See [[The Planck Width Is The Sampling Limit]] and [[It Is A Sampling Space Not A Fixed Grid]]. The preferred-frame tension recorded in the 2026-07-01 note above is now leaning resolved via irregular sampling. It is not closed. He was not asked to adopt a particular irregular construction, or to say the tension is resolved. See [[Does Irregular Sampling Resolve The Preferred Frame]] and [[How Does The Sampling Space Avoid Photon Dispersion]].
+
 > [!note] The count of growing connections (2026-12-01)
 > Eric: "the direction of time is the count of growing connections over the Planck length at c." See [[Connections Cannot Be Undone]] and [[Time Is The Causal Tick Of Collapse]]. This uses the same `c` across a Planck length already identified as the rate of relation. He was not asked whether the count is local or a universal clock: [[Is The Count Of Growing Connections Local Or A Universal Clock]].
 
@@ -110,3 +114,7 @@ This claim needs revision if it cannot reproduce special relativity, if it canno
 - [[Causality Emerges From Pure Causal Possibility]]
 - [[Connections Cannot Be Undone]]
 - [[Is The Count Of Growing Connections Local Or A Universal Clock]]
+- [[The Planck Width Is The Sampling Limit]]
+- [[It Is A Sampling Space Not A Fixed Grid]]
+- [[Does Irregular Sampling Resolve The Preferred Frame]]
+- [[How Does The Sampling Space Avoid Photon Dispersion]]

@@ -4,16 +4,16 @@ status: speculative
 domain:
   - collapse cosmology
   - natural philosophy
-claim_confidence: likely
+claim_confidence: core
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # Bandwidth Pressure Comes From Sampled Values Taking Up Width
 
 ## Claim
 
-There is bandwidth pressure because sampling a value already in use adds no new position. As more connections resonate at more positions between 0 and 1, fewer options remain. Eric is inclined to think a sample takes up a width, the Planck length. Quantization is never complete: nothing is definite until it is sampled and locked.
+There is bandwidth pressure because sampling a value already in use adds no new position. As more connections resonate at more positions between 0 and 1, fewer options remain. A sample takes up a width, the Planck width, which is the sampling limit; that width is established with the first relation and is the same, fixed and consonant for every relation. Quantization is never complete: nothing is definite until it is sampled and locked.
 
 ## Reasoning
 
@@ -37,6 +37,10 @@ He agreed to "sampling a value that's already in use is allowed, and it adds no 
 
 > something that isnt definite until its sampled. if the substrate is truly an analog state - there is no definitive position "fine" enough to be described as the end, only where it can be sampled and locked into state
 
+
+> [!note] Authorial update (2026-12-01)
+> The width is no longer only an inclination. Eric stated that the Planck width is the sampling limit; that "it doesnt use a width before space exists - width is established with the first relation"; and that the width is "the same, fixed, consonant" for every relation. "its not a fixed grid - its a sampling space." See [[The Planck Width Is The Sampling Limit]] and [[It Is A Sampling Space Not A Fixed Grid]]. The 2026-11-29 wording ("i'm inclined to think it takes up a width - the planck length") is kept above and is not deleted. Confidence is now `core`.
+
 ## Implications
 
 - Sampling pressure, which he ties to gravity (see [[Gravity Is Sampling Pressure]]), has a stated origin: positions running out.
@@ -50,10 +54,12 @@ He agreed to "sampling a value that's already in use is allowed, and it adds no 
 
 ## Revision Or Falsification Conditions
 
-Marked `likely` and not `core` because the width is an inclination ("i'm inclined to think"). It would need revision if he decides a sample takes a point, or if a worked model shows the pressure cannot arise this way.
+Marked `core` after the 2026-12-01 statements, which go beyond the earlier inclination. It would need revision if a sample takes a point rather than a width, if the width is not the Planck width, or if a worked model shows the pressure cannot arise this way.
 
 ## Related Pages
 
+- [[The Planck Width Is The Sampling Limit]]
+- [[It Is A Sampling Space Not A Fixed Grid]]
 - [[Gravity Is Sampling Pressure]]
 - [[Entanglement Is Being Born Together]]
 - [[Is A Shared Value One Relation Or Several]]

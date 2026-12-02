@@ -8,7 +8,7 @@ domain:
 provenance: ai-organized
 claim_confidence: mixed
 created: 2026-10-02
-updated: 2026-10-02
+updated: 2026-12-01
 ---
 
 # Can First Actualization Quantize Space
@@ -71,6 +71,9 @@ One specific compatibility issue is that GFT already supplies the kinds of quant
 
 Eric subsequently proposed that a hypergraph structure allows apparently contradictory accounts to be correct at different scales and dimensions. [[Major Physics Frameworks Are Resolution-Dependent Partial Truths]] preserves his exact statement. This suggests looking for relationships between descriptions, including scale changes or projections, rather than requiring identical operations. Which description belongs to which scale or dimension, and the maps connecting them, remain unspecified; the mere presence of hypergraph structure does not settle compatibility.
 
+> [!note] Authorial update (2026-12-01)
+> Width "is established with the first relation"; it "doesnt use a width before space exists." The Planck width is the sampling limit, "the same, fixed, consonant" for every relation, and "its not a fixed grid - its a sampling space." See [[The Planck Width Is The Sampling Limit]] and [[It Is A Sampling Space Not A Fixed Grid]]. This is a direct answer to the worry that a minimum width is being used before space exists. It does not by itself close how first actualization quantizes space, or how a sampling space avoids photon dispersion ([[How Does The Sampling Space Avoid Photon Dispersion]]).
+
 ## Relevant Pages
 
 - [[Reverse Minesweeper As First Relation]]
@@ -81,6 +84,9 @@ Eric subsequently proposed that a hypergraph structure allows apparently contrad
 - [[Quantization Noise Floor]]
 - [[The Unbroken Line]]
 - [[Cosmological Signal Processing]]
+- [[The Planck Width Is The Sampling Limit]]
+- [[It Is A Sampling Space Not A Fixed Grid]]
+- [[How Does The Sampling Space Avoid Photon Dispersion]]
 
 ## Possible Next Steps
 

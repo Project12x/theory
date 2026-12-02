@@ -5,7 +5,7 @@ domain:
   - collapse cosmology
 claim_confidence: core
 created: 2026-04-23
-updated: 2026-11-29
+updated: 2026-12-01
 ---
 
 # Primordial Crystal Lattice Is The Maximum Low-Energy State
@@ -24,6 +24,9 @@ At the same time, the lattice is not eternally superstable. The universe expands
 
 > [!note] Confirmed, but not a rigid crystal (2026-11-29)
 > Read back to Eric: "yes, but its not a rigid crystal - its foamy and fractal." On 2026-11-28: "the planck length i will assume is the lowest energy geometric consonance in 4 dimensions", and "the universe isnt a sphere, its a 4 dimensional spheroid. more like a foamy bubble than a bubble". This answers, in his own words, the difference noted in [[Realization Ontology Working Summary v2]] between a lattice and an irregular structure. Whether the Google Doc's word "hyperbolic" also applies he left open: "I am not sure which applies better". See `research/2026-11-29 Statements Walk.md`.
+
+> [!note] Authorial update (2026-12-01)
+> "its not a fixed grid - its a sampling space." Sampling is irregular: "if it was periodic, you'd end up with a zero sum universe." See [[It Is A Sampling Space Not A Fixed Grid]] and [[Sampling Is Irregular]]. This sharpens the 2026-11-29 "not a rigid crystal - its foamy and fractal" wording above. That wording is not deleted.
 
 ## Implications
 

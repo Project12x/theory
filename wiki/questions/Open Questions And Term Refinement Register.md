@@ -352,7 +352,7 @@ Related pages:
 Sharpened 2026-07-01:
 
 - Historical onset question, superseded 2026-10-02: why is unconstraint non-persistent? Eric now explicitly allows the undifferentiated condition, so do not require him to defend that earlier AI premise. The current questions are what makes first relation possible or actual, why the fluid cannot resist the resulting phase shift, and what selects its structure.
-- Emergent Lorentz invariance: can a *local* update rule make its own lattice rest-frame undetectable — produce reciprocal (symmetric) time dilation — rather than leaving a preferred frame? This is the single hardest and most testable natural-philosophy problem (T2), and the analog-gravity literature shows it generically requires fine-tuning to survive the ~1e-18 bounds. Test seed: H5 (M0 kernel) speed-invariance under graph-automorphism boosts.
+- Emergent Lorentz invariance: can a *local* update rule make its own lattice rest-frame undetectable — produce reciprocal (symmetric) time dilation — rather than leaving a preferred frame? This is the single hardest and most testable natural-philosophy problem (T2), and the analog-gravity literature shows it generically requires fine-tuning to survive the ~1e-18 bounds. Test seed: H5 (M0 kernel) speed-invariance under graph-automorphism boosts. Status 2026-12-01, not closed: leaning resolved via irregular sampling. See [[Does Irregular Sampling Resolve The Preferred Frame]].
 - Black-hole information: adopt holographic complementarity (interior encoded on the horizon from our side; full region from its own side) and retire "reabsorption," or keep reabsorption and accept the collision with the Page-curve result — which? Narrowed 2026-12-01, not closed: Eric stated that black-hole contents (Hawking radiation) go back into the lattice, not the potentiad, and that no connection is ever undone. "Reabsorption into potential" should not be read, after that, as contents leaving the lattice. He was not asked to adopt complementarity. See [[Connections Cannot Be Undone]].
 - `h` naming: settle the minimum-length primitive (`λ`, with `c = λ/τ`) as distinct from both the Planck constant `ħ` and the derived Planck length `ℓ_P`; assign the action-quantum axis (`ħ`) its own place in the ADC picture.
 - Reading debt that would equip these: Volovik (analog gravity) for the `c` / emergent-Lorentz claim; the islands / Page-curve literature for the black-hole information claim.
@@ -388,6 +388,20 @@ From `research/2026-12-01 Statements On Chance, Constraint And Time.md`. Earlier
 - New claim: "the direction of time is the count of growing connections over the Planck length at c"; connections cannot be undone "because there is nothing to get undone towards. The potentiad has no state"; black-hole contents return to the lattice, not the potentiad; the potentiad is approached but never re-reached. See [[Connections Cannot Be Undone]].
 - Open, because he was not asked: whether that count is a local tally (no global now) or a universal clock. See [[Is The Count Of Growing Connections Local Or A Universal Clock]]. This is not treated as changing [[The Tick Is Local And Locked]].
 - [[Does A Black Hole Puncture Through]] remains open. The 2026-12-01 statements lean toward an approach that never re-reaches the potentiad, from our side, but he was not asked to close the fork.
+
+### Authorial update 2026-12-01, second batch
+
+From the later 2026-12-01 statements in `research/2026-12-01 Statements On Chance, Constraint And Time.md`, sections 6 to 8. Earlier wording is not deleted.
+
+- New claim: the Planck width is the sampling limit; "it doesnt use a width before space exists - width is established with the first relation"; the width is "the same, fixed, consonant" for every relation. [[Bandwidth Pressure Comes From Sampled Values Taking Up Width]] is now `core`. See [[The Planck Width Is The Sampling Limit]].
+- New claim: "its not a fixed grid - its a sampling space." See [[It Is A Sampling Space Not A Fixed Grid]]. Sharpens the 2026-11-29 "not a rigid crystal - its foamy and fractal."
+- New claim: sampling is irregular; "if it was periodic, you'd end up with a zero sum universe." Linked, as a reading, to the same-day amplitude statements (the field as a whole cannot go to zero; a particular harmonic can; true zero is the potentiad). See [[Sampling Is Irregular]].
+- **[QUESTION]**, not confirmed: irregular but constrained sampling as "ordered chance" at the base, with periodicity and harmonicity emerging above it. See [[Determinism Is Ordered Chance]].
+- **[QUESTION]**: how does a sampling space with a Planck width avoid photon dispersion of the kind constrained by LHAASO GRB 221009A (*Phys. Rev. Lett.* 133, 071501, 2024)? See [[How Does The Sampling Space Avoid Photon Dispersion]].
+- **[QUESTION]**: the Lorentz / preferred-frame tension (T2, above) is now leaning resolved via irregular sampling. It is not closed. See [[Does Irregular Sampling Resolve The Preferred Frame]]. The T2 bullet in "Sharpened 2026-07-01" is not rewritten as resolved.
+
+- Term: **sampling space.** His word for what the substrate is, if it is not a fixed grid.
+- Term: **Planck width.** Used today as the sampling limit; sits with the earlier "planck length" wording, which is not deleted.
 
 ### Terms recorded 2026-11-29
 

@@ -25,6 +25,9 @@ He said he does not know what would cause chance and is not aware of good eviden
 
 This bears on two earlier statements from 2026-11-29, both still on record in [[Is There True Chance]]: "there is real chance - but the rules prevent anything but a deterministic outcome at the front", and later, "I do not think there is true chance, thats my inclination." The 2026-12-01 statement is not a deletion of either sentence. It offers a way they can stand together: what looks like chance is unordered, and what orders it is constraint. Whether he would still use the words "real chance" was not asked.
 
+> [!note] Interpretation, not confirmed (2026-12-01, later)
+> **[QUESTION]**: a later reading, which he did not explicitly confirm, is that irregular but constrained sampling is "ordered chance" at the base, with periodicity and harmonicity emerging above it. That would sit this claim under [[Sampling Is Irregular]], not only at the level of already-formed oscillators. It is logged as a reading, not as his position. See `research/2026-12-01 Statements On Chance, Constraint And Time.md`, section 8.
+
 ## Implications
 
 - A growth rule need not flip a coin in order to have an outcome. Ordering by constraint is the process.
@@ -42,6 +45,7 @@ This would need revision if he distinguishes a form of chance that is not ordere
 
 ## Related Pages
 
+- [[Sampling Is Irregular]]
 - [[Is There True Chance]]
 - [[Constraint Shows Up As Consonance And Harmonicity]]
 - [[More Harmonically Related Systems Are Less Random]]

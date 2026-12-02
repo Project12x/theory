@@ -131,7 +131,7 @@ This is the compiled Obsidian interface for the philosophy repo.
 | [[Black Holes Grow In Proportion To The Universe]] | Speculative core claim that a black hole grows in step with the universe whatever matter is present; evidence split. | claim |
 | [[Antiparticles Are Reversed-Phase Chords]] | Core: an antiparticle is its partner's chord with the phase running the other way round; with a likely, assistant-suggested answer on matter over antimatter. | claim |
 | [[The CMB Peaks Are The Imprint Of The First Impulse]] | Core: consonance is built in from the first impulse; the CMB peaks record that shared start; settling acts on matter. Not evidence on its own. | claim |
-| [[Bandwidth Pressure Comes From Sampled Values Taking Up Width]] | Likely: a value in use adds no new position, so options run out; he is inclined to think a sample takes up a Planck width. | claim |
+| [[Bandwidth Pressure Comes From Sampled Values Taking Up Width]] | Core: a value in use adds no new position, so options run out; the Planck width is the sampling limit, established with the first relation. | claim |
 | [[A Relations Value Measures Its Consonance]] | Core: a relation's value between 0 and 1 is the roughness of its frequency ratio; consonance pulls it toward 0. | claim |
 | [[Relations Are Made At Two Levels]] | Core: the front makes new lattice; the existing lattice is sampled, making relations and no new space. | claim |
 | [[The Crowding Limit Is A Black Hole]] | Core: crowding slows the clock in ordinary space, and its limit is a black hole. | claim |
@@ -141,6 +141,9 @@ This is the compiled Obsidian interface for the philosophy repo.
 | [[More Harmonically Related Systems Are Less Random]] | Core: more harmonically related systems are less random by nature. Tendency toward harmonic relation is a separate open question. | claim |
 | [[Coupled Oscillators Ultimately Synchronize Or Harmonize]] | Core: coupled oscillators ultimately synchronize or harmonize; settled chaos is not chaos by nature. | claim |
 | [[Connections Cannot Be Undone]] | Core: time is the count of growing connections at `c` over the Planck length; contents of a black hole return to the lattice, never to the potentiad. | claim |
+| [[The Planck Width Is The Sampling Limit]] | Core: the Planck width is the sampling limit; width is established with the first relation and is the same, fixed and consonant for every relation. | claim |
+| [[It Is A Sampling Space Not A Fixed Grid]] | Core: not a fixed grid, a sampling space. Sharpens the 2026-11-29 foamy, fractal lattice. | claim |
+| [[Sampling Is Irregular]] | Core: if sampling were periodic, the result would be a zero-sum universe. | claim |
 
 ## Questions
 
@@ -168,6 +171,8 @@ This is the compiled Obsidian interface for the philosophy repo.
 | [[Do Systems Tend Toward Harmonic Relation]] | Open challenge, not his claim: the bolder reading that systems tend toward harmonic relation. | question |
 | [[Under What Conditions Do Oscillators Fail To Harmonize]] | Open challenges to "ultimately synchronize": critical coupling, persistent attractors, dissipation, falsifiability. | question |
 | [[Is The Count Of Growing Connections Local Or A Universal Clock]] | Open: he was not asked whether the 2026-12-01 count is a local tally or a universal clock. | question |
+| [[How Does The Sampling Space Avoid Photon Dispersion]] | Open: LHAASO bounds constrain naive minimum-length models; how a sampling space with a Planck width avoids a photon lag is not stated. | question |
+| [[Does Irregular Sampling Resolve The Preferred Frame]] | Open: the Lorentz / preferred-frame tension (T2) is leaning resolved via irregular sampling, not closed. | question |
 
 ## Examples
 
