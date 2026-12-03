@@ -6,7 +6,7 @@ domain:
   - natural philosophy
 claim_confidence: core
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-03
 ---
 
 # Antiparticles Are Reversed-Phase Chords
@@ -43,6 +43,7 @@ Asked whether an antiparticle runs backward in time, and told that the mathemati
 - In accepted physics an antiparticle is its particle with the phase reversed, and annihilation does release all the energy as radiation.
 - Constraint: particles and antiparticles have the same mass to about one part in ten billion, so any bias can act only on how they were made, not on what they are now.
 - The answer on matter over antimatter does not produce the observed imbalance of about one part in a billion.
+- Workbench, Stage 4f & Stage 5a Track 5a-C (2026-12-03, AI-assisted 2D/3D covariant models): opposite-chirality scalar Q-balls (`Q = +1` vs `-1`) fell at the same gravitational rate within `0.53%` (Stage 4f-A); in full 3D, a reversed-phase Skyrmion–antiSkyrmion pair ($B = +1 / B = -1$, `s3_conj`) was captured into annihilation strictly faster under conserved-bandwidth gravity (`t_half = 13.75` vs. flat `None`), collapsing `90.6%` of integrated `|B|` into expanding radiation waves (`max |B_net| < 1e-14`) while the central gravity well rebounded dynamically by `23.6%` (Stage 5a-C, `SUPPORTS_ANTIPARTICLE_ANNIHILATION`).
 
 ## Revision Or Falsification Conditions
 

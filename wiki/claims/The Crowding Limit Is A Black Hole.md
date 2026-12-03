@@ -6,7 +6,7 @@ domain:
   - natural philosophy
 claim_confidence: core
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-03
 ---
 
 # The Crowding Limit Is A Black Hole
@@ -36,7 +36,7 @@ This agrees with his earlier statements (2026-11-29): "the front represents the 
 ## Evidence Or Support
 
 - Eric's statements, 2026-11-29 and 2026-11-30. Full record: `research/2026-11-30 Statements On Sampling, Levels And The Limit.md`, section 4.
-- None from experiment.
+- Workbench, Stage 4f Track 4f-C (2026-12-03, AI-assisted covariant conserved-bandwidth formalization with floor $g_{\text{bh}} = 0.04$ and exact $\langle g \rangle \equiv 1$): extreme crowding formed a monotone growing horizon (`R_hor: 0 -> 7.82`), froze internal core clocks by `3.49×`, lifted outer far-field bandwidth (`g_outer: 1.02 -> 1.43`, `|<g>-1| = 3.33e-16`), and trapped `97.1%` of an incoming 3D light pulse inside the horizon (2D showed Fresnel reflection off the sharp step, `36.7%` trapped; verdict `PARTIAL_HORIZON_EFFECT`).
 
 ## Revision Or Falsification Conditions
 

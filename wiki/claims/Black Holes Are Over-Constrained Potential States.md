@@ -5,7 +5,7 @@ domain:
   - collapse cosmology
 claim_confidence: core
 created: 2026-04-23
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # Black Holes Are Over-Constrained Potential States
@@ -90,6 +90,7 @@ More precisely: the black hole itself does not exist in our universe. Only the e
 
 - User clarification, 2026-04-23.
 - Related to [[Resolution Limit]], [[Collapse From Pure Probability]], and [[Meaning Increases Through Constraint Until Resolution Limit]].
+- Workbench, Stage 4f Track 4f-C (2026-12-03, AI-assisted covariant crowding-limit model, verdict `PARTIAL_HORIZON_EFFECT`): extreme crowding under exact global bandwidth conservation $\langle g \rangle \equiv 1$ produced monotone horizon growth (`R_hor: 0 -> 7.82`), `3.49×` internal clock freeze, compensatory outer-cosmos bandwidth rise (`g_outer: 1.02 -> 1.43`), and `97.1%` 3D wave trapping (see also [[The Crowding Limit Is A Black Hole]]). Tests a continuous-field formalization, not the ontological identity between black holes and universes.
 
 ## Revision Or Falsification Conditions
 

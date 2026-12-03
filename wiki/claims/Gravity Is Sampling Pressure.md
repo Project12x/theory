@@ -6,7 +6,7 @@ domain:
   - natural philosophy
 claim_confidence: core
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-03
 ---
 
 # Gravity Is Sampling Pressure
@@ -48,6 +48,11 @@ An assistant had suspected the bandwidth account was Gemini's or its own. It is 
 - Eric's statements, 2026-11-29. Full record: `research/2026-11-29 Statements Walk.md`.
 - Workbench, symbolic check (2026-11-28): one action can give both the matter equations and the equation for a bandwidth deficit; its source comes out as energy density plus pressures. This tests the consistency of an AI-supplied formalization, not the claim.
 - Detectors observe gravitational waves that change shape and not size, as the claim requires. That is also what general relativity predicts.
+- Workbench, Stage 4f & Stage 5a (2026-12-03, AI-assisted covariant conserved-bandwidth formalization $\langle g \rangle \equiv 1$ sourced by linear proper energy density $-T^0{}_0$):
+  - **Equal-fall (WEP):** `3.50%` spread across a `3.41×` scalar mass span and `0.53%` opposite-chirality match (Stage 4f-A); in full 3D, a $B=1$ spherical Skyrmion and a `1.95×` heavier $B=2$ axial torus fell equally within `2.79%` at fine `h=0.15` (`0.51%` in a static gradient, Stage 5a-A).
+  - **Redshift & light bending:** Unpinned shape-vibration breathing clocks redshifted to `0.7897` vs. $\sqrt{0.64}=0.8000$ (Stage 5a C2); massless light packets bent at `1.98×` Newtonian (`0.99×` GR) with `3.5%–7.9%` Shapiro accuracy at close impact parameters (`28.3%` at outer `b=9.5` due to periodic-box halo, Stage 4f-B).
+  - **Independent solver cross-check:** `Skyrmions3D.jl` (Halcrow et al., MIT) confirmed 3D Skyrmion energies to `0.21%–0.25%` (`0.04%` on $E(B=2)/E(B=1)$) and `py-pde` (Zwicker, MIT) confirmed the screened-Poisson conserved-bandwidth gravity well to `0.235%` relative $L^2$.
+  - **Open caveats (workbench bounty list):** Scale separation ($1/m \ll \ell_g$) was input by hand rather than derived; scalar $g(\mathbf{x}, t)$ does not yet carry spin-2 transverse-traceless gravitational waves or frame dragging.
 
 ## Revision Or Falsification Conditions
 
